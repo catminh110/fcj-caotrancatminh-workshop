@@ -6,21 +6,23 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-{{% notice info %}}
-**[TODO - Awaiting Resources]:** Once you provide the completed tasks, dates, references, and achievements for Week 8, I will populate this worklog.
-{{% /notice %}}
+# Week 8 Worklog
 
-### Week 8 Objectives
-- `[Enter Week 8 objectives here...]`
+## 1. Weekly Objectives
+- Implement the **AWS Lambda** backend handler and **Amazon DynamoDB** storage adapter (`DynamoStore`).
+- Integrate **Amazon Cognito** admin authentication, **Amazon SES** notifications, and **Amazon CloudWatch** observability.
 
-### Tasks Carried Out This Week
+## 2. Daily Tasks
+
 | Day | Task Implemented | Start Date (DD/MM/YYYY) | Completion Date (DD/MM/YYYY) | Reference Material |
 | --- | --- | --- | --- | --- |
-| Monday (Thứ 2) | | | | |
-| Tuesday (Thứ 3) | | | | |
-| Wednesday (Thứ 4) | | | | |
-| Thursday (Thứ 5) | | | | |
-| Friday (Thứ 6) | | | | |
+| Monday | • Build the `DynamoStore` adapter for Amazon DynamoDB<br>• Enforce conditional reservation transactions capped at 24 guests per time slot and UUID idempotency | 02/11/2026 | 02/11/2026 | — |
+| Tuesday | • Implement the Lambda handler (`src/aws/handler.ts`) serving public routes (`GET /menu`, `POST /reservations`, `POST /contact`) and `/admin/*` endpoints | 03/11/2026 | 03/11/2026 | — |
+| Wednesday | • Attend the AWS office and check in/out on time<br>• Collaborate with the team to integrate **Amazon Cognito** login via Next.js BFF (`/api/admin/*`) storing access tokens in `HttpOnly` cookies and enforcing the `admin` group gate | 04/11/2026 | 04/11/2026 | [AUREL Restaurant Repo](https://github.com/ndthuy21/aurel-restaurant) |
+| Thursday | • Integrate **Amazon SES** in Lambda to send reservation acknowledgment emails<br>• Handle email delivery failures gracefully without rolling back saved reservations | 05/11/2026 | 05/11/2026 | — |
+| Friday | • Configure API rate limiting (30 requests/IP/15 min and 5 requests/email/15 min)<br>• Set up structured logging and metrics monitoring in **Amazon CloudWatch** | 06/11/2026 | 06/11/2026 | — |
 
-### Week 8 Achievements
-- `[Summarize Week 8 achievements here...]`
+## 3. Weekly Achievements
+- Completed `DynamoStore` and the Lambda handler supporting both guest routes and `admin`-gated endpoints.
+- Integrated Cognito BFF authentication with `HttpOnly` cookies and automated SES acknowledgment emails.
+- Added TTL-backed rate limiting and CloudWatch logging for operational visibility.

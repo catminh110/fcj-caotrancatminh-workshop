@@ -23,6 +23,7 @@ theme = "hugo-theme-learn"
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false
+  disableInlineCopyToClipBoard = true
 
 [Languages]
   [Languages.en]

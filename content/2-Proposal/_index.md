@@ -6,66 +6,54 @@ chapter: false
 pre: " <b> 2. </b> "
 ---
 
-# [TODO: Project / Workshop Proposal Title]
+# Project / Workshop Proposal
 
-{{% notice info %}}
-**[TODO - Awaiting Resources]:** Once you provide the proposal content, architecture diagrams, cost estimation files, and related resources, I will populate the exact information into this section of the workshop.
-{{% /notice %}}
+## Proposal Overview
 
----
+| Item | Details |
+| --- | --- |
+| **Project Title** | `[TODO: Project / Workshop Proposal Title]` |
+| **Author** | Cao Trần Cát Minh |
+| **Target AWS Services** | `[TODO: Core AWS services]` |
+| **Estimated Monthly Budget** | `[TODO: USD/month]` |
+| **Pricing Calculator URL** | `[TODO: Insert AWS Pricing Calculator share URL]` |
 
-### 1. Executive Summary
+## 1. Executive Summary
+- `[TODO: Summarize core goal, target users, key AWS services, and expected impact]`
 
-> **[TODO - Awaiting Resources]:** Summarize the core goal, target users, key AWS services, and expected impact of your proposed solution.
+## 2. Problem Statement
 
----
+| Aspect | Details |
+| --- | --- |
+| **Current Challenges** | `[TODO: Describe existing operational/technical pain points]` |
+| **Proposed Solution** | `[TODO: Describe how the AWS architecture solves these challenges]` |
+| **Expected Benefits & ROI** | `[TODO: Summarize efficiency gains, scalability, and cost benefits]` |
 
-### 2. Problem Statement
+## 3. Solution Architecture (AWS Standard)
 
-#### Current Challenges
-- `[TODO: Describe existing operational/technical pain points]`
-
-#### Proposed Solution
-- `[TODO: Describe how the AWS architecture solves these challenges]`
-
-#### Expected Benefits & ROI
-- `[TODO: Summarize efficiency gains, scalability, and cost benefits]`
-
----
-
-### 3. Solution Architecture (AWS Standard)
-
-> **[TODO - Awaiting Resources]:** Once you provide the architecture diagram image(s), save them to `static/images/2-Proposal/` and I will embed them directly below.
+- **Expected diagram path:** `static/images/2-Proposal/architecture-diagram.png`
 
 <!-- Uncomment and update filename when the architecture diagram is ready:
 ![AWS Solution Architecture Diagram](/images/2-Proposal/architecture-diagram.png)
 -->
 
-- **Expected diagram path:** `/images/2-Proposal/architecture-diagram.png`
-
-#### AWS Services Used
+### AWS Services Used
 - `[TODO: List AWS services and their responsibilities]`
 
-#### Component Design
+### Component Design
 - `[TODO: Describe data flow and interaction between components]`
 
----
-
-### 4. Technical Implementation & Code / IaC Placeholders
-
-> **[TODO - Awaiting Resources]:** Once you provide the Infrastructure as Code (CloudFormation/Terraform/CDK) templates or deployment scripts, I will place them here.
+## 4. Technical Implementation
 
 ```yaml
-# TODO: Insert CloudFormation / IaC snippet or configuration summary when provided
+# TODO: Insert CloudFormation / IaC snippet or configuration summary
 ```
 
 ```bash
-# TODO: Insert deployment CLI commands or setup script when provided
+# TODO: Insert deployment CLI commands or setup script
 ```
 
----
-
-### 5. Timeline & Milestones
+## 5. Timeline & Milestones
 
 | Phase | Duration | Key Deliverables | Status |
 | --- | --- | --- | --- |
@@ -73,32 +61,26 @@ pre: " <b> 2. </b> "
 | Phase 2: Implementation & Integration | `[TODO]` | `[TODO]` | Pending |
 | Phase 3: Testing, Optimization & Handover | `[TODO]` | `[TODO]` | Pending |
 
----
+## 6. Budget Estimation & Attachments
 
-### 6. Budget Estimation & Attachments
-
-- **AWS Pricing Calculator Link:** `[TODO: Insert AWS Pricing Calculator share URL]`
-- **Attachments (`static/files/2-Proposal/`):**
-
-> **[TODO - Awaiting Resources]:** Once you provide the budget estimation PDF or proposal documents, place them in `static/files/2-Proposal/` and uncomment the download links below.
+- **AWS Pricing Calculator:** `[TODO: Insert AWS Pricing Calculator share URL]`
+- **Attachments directory:** `static/files/2-Proposal/`
 
 <!-- Uncomment and update filenames when files are available:
 - [Download Budget Estimation (PDF)](/files/2-Proposal/budget-estimation.pdf)
 - [Download Solution Design Document (PDF)](/files/2-Proposal/solution-design.pdf)
 -->
 
----
-
-### 7. Risk Assessment
+## 7. Risk Assessment
 
 | Risk | Impact | Probability | Mitigation Strategy |
 | --- | --- | --- | --- |
 | `[TODO: Risk 1]` | `[TODO]` | `[TODO]` | `[TODO]` |
 | `[TODO: Risk 2]` | `[TODO]` | `[TODO]` | `[TODO]` |
 
----
+## 8. Expected Outcomes
 
-### 8. Expected Outcomes
-
-- **Technical Improvements:** `[TODO: List measurable technical outcomes]`
-- **Long-term Value:** `[TODO: List sustainability and future extensibility value]`
+| Category | Description |
+| --- | --- |
+| **Technical Improvements** | `[TODO: List measurable technical outcomes]` |
+| **Long-term Value** | `[TODO: List sustainability and future extensibility value]` |

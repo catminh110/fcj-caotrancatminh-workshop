@@ -6,21 +6,23 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-{{% notice info %}}
-**[TODO - Awaiting Resources]:** Once you provide the completed tasks, dates, references, and achievements for Week 9, I will populate this worklog.
-{{% /notice %}}
+# Week 9 Worklog
 
-### Week 9 Objectives
-- `[Enter Week 9 objectives here...]`
+## 1. Weekly Objectives
+- Package the application for production and create automation scripts for Lambda bundling, data seeding, and admin provisioning.
+- Deploy the backend stack with **AWS SAM** (`ap-southeast-1`) and host the frontend on **AWS Amplify Hosting**.
 
-### Tasks Carried Out This Week
+## 2. Daily Tasks
+
 | Day | Task Implemented | Start Date (DD/MM/YYYY) | Completion Date (DD/MM/YYYY) | Reference Material |
 | --- | --- | --- | --- | --- |
-| Monday (Thứ 2) | | | | |
-| Tuesday (Thứ 3) | | | | |
-| Wednesday (Thứ 4) | | | | |
-| Thursday (Thứ 5) | | | | |
-| Friday (Thứ 6) | | | | |
+| Monday | • Build operational scripts: Lambda bundler (`scripts/build-lambda.mjs`), DynamoDB 100-dish seeder (`scripts/seed-aws.mjs`), and Cognito admin creator (`scripts/create-admin.mjs`) | 09/11/2026 | 09/11/2026 | — |
+| Tuesday | • Attend the AWS office and check in/out on time<br>• Run `sam validate`, `sam build`, and `sam deploy --guided` with the team to deploy `aurel-backend` to `ap-southeast-1` | 10/11/2026 | 10/11/2026 | [AWS SAM Documentation](https://docs.aws.amazon.com/serverless-application-model/) |
+| Wednesday | • Package the production release (`Package AUREL restaurant for production deployment`)<br>• Finalize `amplify.yml` build spec and `infra/amplify.yaml` CloudFormation template | 11/11/2026 | 11/11/2026 | — |
+| Thursday | • Connect the repository to **AWS Amplify Hosting** and inject SSR environment variables (`scripts/amplify-env.mjs`)<br>• Update `FrontendOrigin` to configure API Gateway and S3 CORS rules | 12/11/2026 | 12/11/2026 | [AUREL Live Demo](https://main.d2rkhtb7c0k5r7.amplifyapp.com/) |
+| Friday | • Verify live site functionality on the Amplify domain<br>• Saturday (`14/11/2026`): Attend the AWS office for check-in, team sync, and milestone progress review | 13/11/2026 | 14/11/2026 | — |
 
-### Week 9 Achievements
-- `[Summarize Week 9 achievements here...]`
+## 3. Weekly Achievements
+- Deployed the `aurel-backend` Serverless stack to `ap-southeast-1` via AWS SAM and seeded 100 dishes into DynamoDB.
+- Hosted the Next.js frontend on **AWS Amplify Hosting** with SSR environment variables and matching CORS policies.
+- Completed the weekend on-site progress review with the team at the AWS office on Saturday (`14/11/2026`).

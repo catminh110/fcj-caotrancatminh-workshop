@@ -6,21 +6,23 @@ chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-{{% notice info %}}
-**[TODO - Chờ cập nhật tài nguyên]:** Khi bạn gửi thông tin công việc triển khai, ngày thực hiện, tài liệu tham khảo và kết quả của Tuần 12, tôi sẽ bắt đầu điền vào đúng vị trí trong trang này.
-{{% /notice %}}
+# Worklog Tuần 12
 
-### Mục tiêu tuần 12
-- `[Ghi mục tiêu tuần 12 vào đây...]`
+## 1. Mục tiêu tuần
+- Hoàn thiện quy trình dọn dẹp tài nguyên AWS (Clean Up) an toàn, tránh phát sinh chi phí sau thực tập.
+- Hoàn tất toàn bộ nội dung báo cáo song ngữ Việt – Anh và chuẩn bị buổi bảo vệ / thuyết trình tổng kết OJT.
 
-### Công việc triển khai trong tuần
-| Thứ | Công việc triển khai | Ngày bắt đầu (DD/MM/YYYY) | Ngày hoàn thành (DD/MM/YYYY) | Nguồn tài liệu / Tham khảo |
+## 2. Công việc triển khai
+
+| Thứ | Công việc triển khai | Ngày bắt đầu (DD/MM/YYYY) | Ngày hoàn thành (DD/MM/YYYY) | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| Thứ 2 | | | | |
-| Thứ 3 | | | | |
-| Thứ 4 | | | | |
-| Thứ 5 | | | | |
-| Thứ 6 | | | | |
+| Thứ 2 | • Viết hướng dẫn dọn dẹp tài nguyên (Clean Up) chi tiết: xóa Amplify App, chạy `sam delete --stack-name aurel-backend` và xóa thủ công bảng DynamoDB / bucket S3 có chính sách `Retain` | 30/11/2026 | 30/11/2026 | — |
+| Thứ 3 | • Rà soát và đồng bộ toàn bộ nội dung song ngữ (Tiếng Việt & Tiếng Anh) trên website báo cáo Hugo<br>• Kiểm tra lại toàn bộ liên kết, bảng biểu và hình ảnh hiển thị | 01/12/2026 | 01/12/2026 | — |
+| Thứ 4 | • Hoàn thiện phần **Tự đánh giá (Self-Assessment)** và **Chia sẻ, đóng góp ý kiến (Feedback)** cho chương trình First Cloud AI Journey | 02/12/2026 | 02/12/2026 | — |
+| Thứ 5 | • Họp nhóm tổng duyệt slide thuyết trình, kịch bản demo trực tiếp dự án **AUREL · Dining & Wine** và phân công phần trình bày | 03/12/2026 | 03/12/2026 | — |
+| Thứ 6 | • Kiểm tra lần cuối toàn bộ hai kho mã nguồn GitHub (`aurel-restaurant` & `fcj-caotrancatminh-workshop`)<br>• Xuất bản GitHub Pages, nộp báo cáo thực tập và hoàn thành kỳ OJT | 04/12/2026 | 04/12/2026 | [Workshop Portfolio Repo](https://github.com/catminh110/fcj-caotrancatminh-workshop) |
 
-### Kết quả đạt được tuần 12
-- `[Ghi tóm tắt kết quả đạt được tuần 12...]`
+## 3. Kết quả đạt được
+- Hoàn thiện quy trình dọn dẹp tài nguyên AWS đầy đủ, đảm bảo kiểm soát chi phí bằng không sau khi kết thúc demo.
+- Đồng bộ hoàn chỉnh website báo cáo thực tập song ngữ (70 trang EN / 69 trang VI) và deploy thành công lên GitHub Pages.
+- Sẵn sàng cùng nhóm báo cáo tổng kết đồ án **AUREL · Dining & Wine** và hoàn thành tốt kỳ thực tập OJT tại FPTU x FCAJ.

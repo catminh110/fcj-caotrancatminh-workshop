@@ -6,21 +6,23 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-{{% notice info %}}
-**[TODO - Chờ cập nhật tài nguyên]:** Khi bạn gửi thông tin công việc triển khai, ngày thực hiện, tài liệu tham khảo và kết quả của Tuần 9, tôi sẽ bắt đầu điền vào đúng vị trí trong trang này.
-{{% /notice %}}
+# Worklog Tuần 9
 
-### Mục tiêu tuần 9
-- `[Ghi mục tiêu tuần 9 vào đây...]`
+## 1. Mục tiêu tuần
+- Đóng gói ứng dụng cho môi trường production và viết các script hỗ trợ triển khai tự động.
+- Triển khai backend lên AWS bằng **AWS SAM** (`ap-southeast-1`) và đưa frontend lên **AWS Amplify Hosting**.
 
-### Công việc triển khai trong tuần
-| Thứ | Công việc triển khai | Ngày bắt đầu (DD/MM/YYYY) | Ngày hoàn thành (DD/MM/YYYY) | Nguồn tài liệu / Tham khảo |
+## 2. Công việc triển khai
+
+| Thứ | Công việc triển khai | Ngày bắt đầu (DD/MM/YYYY) | Ngày hoàn thành (DD/MM/YYYY) | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| Thứ 2 | | | | |
-| Thứ 3 | | | | |
-| Thứ 4 | | | | |
-| Thứ 5 | | | | |
-| Thứ 6 | | | | |
+| Thứ 2 | • Viết các script vận hành: đóng gói bundle Lambda (`scripts/build-lambda.mjs`), nạp 100 món ăn lên DynamoDB (`scripts/seed-aws.mjs`) và tạo admin Cognito (`scripts/create-admin.mjs`) | 09/11/2026 | 09/11/2026 | — |
+| Thứ 3 | • Lên văn phòng AWS, check-in/check-out đúng giờ<br>• Cùng nhóm chạy `sam validate`, `sam build` và `sam deploy --guided` để triển khai stack `aurel-backend` lên region `ap-southeast-1` | 10/11/2026 | 10/11/2026 | [AWS SAM Documentation](https://docs.aws.amazon.com/serverless-application-model/) |
+| Thứ 4 | • Đóng gói bản hoàn chỉnh của dự án (`Package AUREL restaurant for production deployment`)<br>• Hoàn thiện cấu hình build `amplify.yml` và template `infra/amplify.yaml` | 11/11/2026 | 11/11/2026 | — |
+| Thứ 5 | • Kết nối repository với **AWS Amplify Hosting**, cấu hình biến môi trường SSR (`scripts/amplify-env.mjs`)<br>• Cập nhật lại `FrontendOrigin` cho CORS của API Gateway và S3 | 12/11/2026 | 12/11/2026 | [AUREL Live Demo](https://main.d2rkhtb7c0k5r7.amplifyapp.com/) |
+| Thứ 6 | • Kiểm tra hoạt động thực tế của hệ thống trên domain Amplify<br>• Thứ 7 (`14/11/2026`): Lên văn phòng AWS check-in, tham gia buổi sinh hoạt và review tiến độ cùng nhóm | 13/11/2026 | 14/11/2026 | — |
 
-### Kết quả đạt được tuần 9
-- `[Ghi tóm tắt kết quả đạt được tuần 9...]`
+## 3. Kết quả đạt được
+- Triển khai thành công toàn bộ backend Serverless (`aurel-backend`) lên AWS region `ap-southeast-1` bằng AWS SAM và nạp dữ liệu mẫu 100 món lên DynamoDB.
+- Đưa frontend Next.js lên **AWS Amplify Hosting** thành công kèm cấu hình biến môi trường SSR và CORS đồng bộ.
+- Hoàn thành buổi review tiến độ trực tiếp tại văn phòng AWS vào Thứ 7 (`14/11/2026`).

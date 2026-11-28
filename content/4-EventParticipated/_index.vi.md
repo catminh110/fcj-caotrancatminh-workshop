@@ -8,26 +8,22 @@ pre: " <b> 4. </b> "
 
 # Các sự kiện (Events) đã tham gia
 
-{{% notice info %}}
-**[TODO - Chờ cập nhật tài nguyên]:** Khi bạn gửi thông tin, ghi chú và hình ảnh từ các sự kiện/workshop AWS đã tham gia, tôi sẽ bắt đầu điền các thông tin đó vào đúng vị trí này.
-{{% /notice %}}
+## Chọn nhanh sự kiện
 
-### [Event 1](4.1-event1/)
-&emsp;**Tên sự kiện:** `[TODO: Tên sự kiện 1]`
+<div class="box-grid">
+  <a class="nav-box" href="4.1-event1/">
+    <div class="nav-box-header"><span class="nav-box-num">4.1</span><span class="nav-box-title">Event 1</span></div>
+    <p class="nav-box-desc">[TODO: Tên sự kiện 1 — Thời gian &amp; Vai trò]</p>
+  </a>
+  <a class="nav-box" href="4.2-event2/">
+    <div class="nav-box-header"><span class="nav-box-num">4.2</span><span class="nav-box-title">Event 2</span></div>
+    <p class="nav-box-desc">[TODO: Tên sự kiện 2 — Thời gian &amp; Vai trò]</p>
+  </a>
+</div>
 
-&emsp;**Thời gian:** `[TODO: DD/MM/YYYY]`
+## Bảng tổng hợp sự kiện
 
-&emsp;**Địa điểm:** `[TODO: Địa điểm tổ chức]`
-
-&emsp;**Vai trò:** `[TODO: Người tham dự / Hỗ trợ / Diễn giả]`
-
----
-
-### [Event 2](4.2-event2/)
-&emsp;**Tên sự kiện:** `[TODO: Tên sự kiện 2]`
-
-&emsp;**Thời gian:** `[TODO: DD/MM/YYYY]`
-
-&emsp;**Địa điểm:** `[TODO: Địa điểm tổ chức]`
-
-&emsp;**Vai trò:** `[TODO: Người tham dự / Hỗ trợ / Diễn giả]`
+| Sự kiện | Thời gian | Địa điểm | Vai trò | Chi tiết |
+| --- | --- | --- | --- | --- |
+| `[TODO: Tên sự kiện 1]` | `[TODO: DD/MM/YYYY]` | `[TODO: Địa điểm]` | `[TODO: Người tham dự / Hỗ trợ / Diễn giả]` | [Xem](4.1-event1/) |
+| `[TODO: Tên sự kiện 2]` | `[TODO: DD/MM/YYYY]` | `[TODO: Địa điểm]` | `[TODO: Người tham dự / Hỗ trợ / Diễn giả]` | [Xem](4.2-event2/) |

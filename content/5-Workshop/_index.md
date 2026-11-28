@@ -6,74 +6,66 @@ chapter: false
 pre: " <b> 5. </b> "
 ---
 
-# [TODO: AWS Workshop Title]
+# AWS Cloud Workshop
 
-{{% notice info %}}
-**Author:** Cao Trần Cát Minh  
-**[TODO - Awaiting Resources]:** Once you provide the files/resources (screenshots, AWS architecture diagrams, CloudFormation/Terraform/Dockerfile templates, and deployment scripts), I will populate the exact information into the corresponding sections of this workshop.
-{{% /notice %}}
+## Workshop Information
 
-## Overview
+| Item | Details |
+| --- | --- |
+| **Workshop Title** | `[TODO: AWS Workshop Title]` |
+| **Author** | Cao Trần Cát Minh |
+| **Target AWS Region** | `[TODO: e.g., ap-southeast-1 / us-east-1]` |
+| **Core AWS Services** | `[TODO: List main AWS services used]` |
+| **Attachments Path** | `static/files/5-Workshop/` |
 
-> **[TODO - Awaiting Resources]:** Summarize the workshop topic, problem scenario, AWS services covered, and target audience.
+## Workshop Modules
+
+<div class="box-grid">
+  <a class="nav-box" href="5.1-workshop-overview/">
+    <div class="nav-box-header"><span class="nav-box-num">5.1</span><span class="nav-box-title">Overview &amp; Architecture</span></div>
+    <p class="nav-box-desc">Problem scenario, overall AWS architecture diagram, and core component breakdown.</p>
+  </a>
+  <a class="nav-box" href="5.2-prerequiste/">
+    <div class="nav-box-header"><span class="nav-box-num">5.2</span><span class="nav-box-title">Prerequisites</span></div>
+    <p class="nav-box-desc">AWS account, IAM permissions, local CLI/IaC tools, and environment bootstrap.</p>
+  </a>
+  <a class="nav-box" href="5.3-module-1/">
+    <div class="nav-box-header"><span class="nav-box-num">5.3</span><span class="nav-box-title">Module 1: Core Infrastructure</span></div>
+    <p class="nav-box-desc">VPC networking, subnets, security groups, IAM roles, and foundational storage.</p>
+  </a>
+  <a class="nav-box" href="5.4-module-2/">
+    <div class="nav-box-header"><span class="nav-box-num">5.4</span><span class="nav-box-title">Module 2: Service Deployment</span></div>
+    <p class="nav-box-desc">Compute, containers or serverless services, database setup, and application deployment.</p>
+  </a>
+  <a class="nav-box" href="5.5-module-3/">
+    <div class="nav-box-header"><span class="nav-box-num">5.5</span><span class="nav-box-title">Module 3: Testing &amp; Security</span></div>
+    <p class="nav-box-desc">End-to-end validation, CloudWatch monitoring, logging, alarms, and security hardening.</p>
+  </a>
+  <a class="nav-box" href="5.6-cleanup/">
+    <div class="nav-box-header"><span class="nav-box-num">5.6</span><span class="nav-box-title">Clean Up Resources</span></div>
+    <p class="nav-box-desc">Ordered teardown steps and scripts to remove all provisioned AWS resources.</p>
+  </a>
+</div>
+
+## Learning Objectives & Architecture
 
 ### Learning Objectives
 - `[TODO: Objective 1]`
 - `[TODO: Objective 2]`
 - `[TODO: Objective 3]`
 
----
-
-## 1. AWS Architecture Diagram
-
-> **[TODO - Awaiting Resources]:** Once you provide the overall AWS architecture diagram, place it in `static/images/5-Workshop/5.1-Workshop-overview/` and I will embed it here.
+### Overall Architecture Diagram
+- **Expected diagram path:** `/images/5-Workshop/5.1-Workshop-overview/overall-architecture.png`
 
 <!-- Uncomment and update filename when the architecture diagram is ready:
 ![Overall AWS Architecture Diagram](/images/5-Workshop/5.1-Workshop-overview/overall-architecture.png)
 -->
 
-- **Expected diagram path:** `/images/5-Workshop/5.1-Workshop-overview/overall-architecture.png`
+## Shared Workshop Attachments
 
----
-
-## 2. High-Quality Illustrations
-
-> **[TODO - Awaiting Resources]:** Once you provide key overview screenshots or workflow visuals, I will organize them into `static/images/5-Workshop/` and reference them here.
-
-<!-- Uncomment and update filename when illustrations are ready:
-![Workshop Overview Illustration](/images/5-Workshop/5.1-Workshop-overview/overview-illustration.png)
--->
-
----
-
-## 3. Deployment Scripts & Code Snippets
-
-> **[TODO - Awaiting Resources]:** Once you provide quickstart commands or IaC snippets for the workshop setup, I will place them in the code blocks below.
-
-```bash
-# TODO: Insert overall workshop setup or verification commands when provided
-```
-
----
-
-## 4. Attachments (CloudFormation, Dockerfile, Terraform, Scripts, ...)
-
-> **[TODO - Awaiting Resources]:** Once you provide attachment files, store them under `static/files/5-Workshop/` and I will activate the download links below.
-
-<!-- Uncomment and update filenames when files are available:
-- **CloudFormation Template:** [workshop-stack.yaml](/files/5-Workshop/cloudformation/workshop-stack.yaml)
-- **Terraform Configuration:** [terraform-bundle.zip](/files/5-Workshop/terraform/terraform-bundle.zip)
-- **Dockerfile:** [Dockerfile](/files/5-Workshop/docker/Dockerfile)
-- **Helper Script:** [setup.sh](/files/5-Workshop/scripts/setup.sh)
--->
-
----
-
-## Workshop Modules
-
-1. [Workshop Overview & Architecture](5.1-workshop-overview/)
-2. [Prerequisites & Environment Setup](5.2-prerequiste/)
-3. [Module 1 - Core Infrastructure & Networking](5.3-module-1/)
-4. [Module 2 - Service & Application Deployment](5.4-module-2/)
-5. [Module 3 - Testing, Monitoring & Security](5.5-module-3/)
-6. [Clean Up Resources](5.6-cleanup/)
+| Category | Directory Path | Description |
+| --- | --- | --- |
+| **CloudFormation** | `static/files/5-Workshop/cloudformation/` | Infrastructure templates (`.yaml`, `.yml`, `.json`) |
+| **Terraform** | `static/files/5-Workshop/terraform/` | Terraform configurations and `.tfvars` files |
+| **Docker** | `static/files/5-Workshop/docker/` | `Dockerfile` and `docker-compose.yml` manifests |
+| **Scripts** | `static/files/5-Workshop/scripts/` | Deployment, verification, and cleanup scripts |

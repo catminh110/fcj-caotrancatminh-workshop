@@ -6,26 +6,27 @@ chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-# Summary Report: "[TODO: Event 2 Name]"
+# Event 2 Summary Report
 
-{{% notice info %}}
-**[TODO - Awaiting Resources]:** Once you provide event notes, speaker list, key takeaways, and event photos, I will populate this page.
-{{% /notice %}}
+## Event Information
 
-### Event Information
-- **Date & Time:** `[TODO: DD/MM/YYYY]`
-- **Location:** `[TODO: Location]`
-- **Role:** `[TODO: Attendee / Support / Speaker]`
+| Field | Details |
+| --- | --- |
+| **Event Name** | `[TODO: Event 2 Name]` |
+| **Date & Time** | `[TODO: DD/MM/YYYY]` |
+| **Location** | `[TODO: Event Location]` |
+| **Role** | `[TODO: Attendee / Support / Speaker]` |
+| **Speakers** | `[TODO: List of speakers]` |
 
-### Event Objectives & Speakers
-- `[TODO: Event Objectives]`
-- `[TODO: Speakers]`
+## 1. Event Objectives
+- `[TODO: Objective 1]`
+- `[TODO: Objective 2]`
 
-### Key Highlights & Takeaways
+## 2. Key Takeaways
 - `[TODO: Key Highlight 1]`
 - `[TODO: Key Highlight 2]`
 
-### Event Photos
+## 3. Event Photos
 <!-- Uncomment and update path when photos are provided:
 ![Event 2 Photo](/images/event2-photo.png)
 -->

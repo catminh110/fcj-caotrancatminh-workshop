@@ -6,21 +6,23 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-{{% notice info %}}
-**[TODO - Chờ cập nhật tài nguyên]:** Khi bạn gửi thông tin công việc triển khai, ngày thực hiện, tài liệu tham khảo và kết quả của Tuần 5, tôi sẽ bắt đầu điền vào đúng vị trí trong trang này.
-{{% /notice %}}
+# Worklog Tuần 5
 
-### Mục tiêu tuần 5
-- `[Ghi mục tiêu tuần 5 vào đây...]`
+## 1. Mục tiêu tuần
+- Nắm vững các dịch vụ lưu trữ trên AWS (EBS, EFS, Amazon S3) và cơ chế S3 Presigned URL.
+- Khởi tạo khung mã nguồn frontend cho dự án AUREL, chuẩn bị dữ liệu mẫu và bản nháp Proposal.
 
-### Công việc triển khai trong tuần
-| Thứ | Công việc triển khai | Ngày bắt đầu (DD/MM/YYYY) | Ngày hoàn thành (DD/MM/YYYY) | Nguồn tài liệu / Tham khảo |
+## 2. Công việc triển khai
+
+| Thứ | Công việc triển khai | Ngày bắt đầu (DD/MM/YYYY) | Ngày hoàn thành (DD/MM/YYYY) | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| Thứ 2 | | | | |
-| Thứ 3 | | | | |
-| Thứ 4 | | | | |
-| Thứ 5 | | | | |
-| Thứ 6 | | | | |
+| Thứ 2 | • Học Module 4 về các giải pháp lưu trữ đám mây: Amazon EBS, EFS và lưu trữ đối tượng trên **Amazon S3** | 12/10/2026 | 12/10/2026 | [AWS Study Group YouTube](https://www.youtube.com/@AWSStudyGroup) |
+| Thứ 3 | • Thực hành Lab tạo S3 Bucket, bật Block Public Access<br>• Cấu hình Versioning và thiết lập Lifecycle Rules tự động quản lý vòng đời tệp | 13/10/2026 | 13/10/2026 | — |
+| Thứ 4 | • Lên văn phòng AWS, check-in/check-out đúng giờ<br>• Tìm hiểu cơ chế **S3 Presigned URL** (PUT 2 phút / GET 15 phút) để áp dụng cho tính năng upload và hiển thị ảnh món ăn riêng tư trong dự án AUREL | 14/10/2026 | 14/10/2026 | [AUREL Restaurant Repo](https://github.com/ndthuy21/aurel-restaurant) |
+| Thứ 5 | • Khởi tạo khung dự án `aurel-restaurant` với Next.js 15, React 19, TypeScript và Tailwind CSS<br>• Thiết kế giao diện chủ đạo theo tông màu dark/gold | 15/10/2026 | 15/10/2026 | — |
+| Thứ 6 | • Xây dựng bộ dữ liệu mẫu 100 món ăn Việt kèm ảnh WebP tối ưu và ghi chú nguồn/giấy phép ảnh<br>• Viết bản nháp Proposal cho dự án nhóm | 16/10/2026 | 16/10/2026 | — |
 
-### Kết quả đạt được tuần 5
-- `[Ghi tóm tắt kết quả đạt được tuần 5...]`
+## 3. Kết quả đạt được
+- Hiểu rõ cách phân biệt và sử dụng EBS, EFS, S3 cũng như cách bảo vệ bucket riêng tư bằng Block Public Access và Presigned URLs.
+- Khởi tạo thành công repository/khung dự án `aurel-restaurant` (Next.js 15 + TypeScript + Tailwind CSS) với phong cách dark/gold.
+- Hoàn thiện bộ dữ liệu mẫu 100 món ăn Việt kèm ảnh WebP và bản nháp Proposal của nhóm.

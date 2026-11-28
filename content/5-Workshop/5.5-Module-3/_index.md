@@ -8,31 +8,19 @@ pre: " <b> 5.5. </b> "
 
 # Module 3: Testing, Monitoring & Security
 
-{{% notice info %}}
-**[TODO - Awaiting Resources]:** Once you provide the files/resources for Module 3 (verification steps, CloudWatch/security monitoring setup, IAM/policy configurations, screenshots, and scripts), I will populate the exact information into this module.
-{{% /notice %}}
-
 ## Module Objectives
 - `[TODO: Objective 1 — e.g., End-to-End Connectivity & Functional Testing]`
 - `[TODO: Objective 2 — e.g., Observability, Logging, Alarms & Security Hardening]`
 
----
-
 ## 1. AWS Architecture Diagram
-
-> **[TODO - Awaiting Resources]:** Once you provide the Module 3 monitoring/security architecture diagram, place it in `static/images/5-Workshop/5.5-Module-3/` and I will embed it here.
+- **Expected diagram path:** `/images/5-Workshop/5.5-Module-3/architecture-diagram.png`
 
 <!-- Uncomment and update filename when the architecture diagram is ready:
 ![Module 3 AWS Architecture Diagram](/images/5-Workshop/5.5-Module-3/architecture-diagram.png)
 -->
 
-- **Expected diagram path:** `/images/5-Workshop/5.5-Module-3/architecture-diagram.png`
-
----
-
-## 2. High-Quality Illustrations
-
-> **[TODO - Awaiting Resources]:** Once you provide high-resolution verification/dashboard screenshots for Module 3, save them in `static/images/5-Workshop/5.5-Module-3/` and I will insert them below.
+## 2. Step-by-Step Illustrations
+- **Image directory:** `static/images/5-Workshop/5.5-Module-3/`
 
 ### Step 1: `[TODO: Verification & Testing]`
 <!-- Uncomment and update filename when screenshots are ready:
@@ -44,29 +32,20 @@ pre: " <b> 5.5. </b> "
 ![Module 3 - Step 2](/images/5-Workshop/5.5-Module-3/step-02.png)
 -->
 
-- **Image folder path:** `static/images/5-Workshop/5.5-Module-3/`
-
----
-
-## 3. Code Snippet / Deployment Script
-
-> **[TODO - Awaiting Resources]:** Once you provide security policy JSON, test commands, or monitoring scripts for Module 3, I will populate these code blocks.
+## 3. Code Snippet / Verification Script
 
 ```json
 {
-  "TODO": "Insert security policy / IAM / bucket / endpoint policy JSON when provided"
+  "TODO": "Insert security policy / IAM / bucket / endpoint policy JSON"
 }
 ```
 
 ```bash
-# TODO: Insert validation, load-testing, or log inspection CLI commands when provided
+# TODO: Insert validation, load-testing, or log inspection CLI commands
 ```
 
----
-
-## 4. Attachments (CloudFormation, Dockerfile, Terraform, Scripts, ...)
-
-> **[TODO - Awaiting Resources]:** Once you provide test scripts or security policy templates for Module 3, store them under `static/files/5-Workshop/` and I will activate the links below.
+## 4. Attachments
+- **Files directory:** `static/files/5-Workshop/`
 
 <!-- Uncomment and update filenames when files are available:
 - [Download Module 3 Monitoring CloudFormation Template (.yaml)](/files/5-Workshop/cloudformation/module3-monitoring.yaml)

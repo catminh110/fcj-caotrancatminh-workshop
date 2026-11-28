@@ -6,26 +6,26 @@ chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
-# [TODO: Tiêu đề Blog 2]
+# Blog 2
 
-{{% notice info %}}
-**[TODO - Chờ cập nhật tài nguyên]:** Khi bạn gửi nội dung bài viết, hình ảnh minh họa, code snippet và đường dẫn bài đăng, tôi sẽ bắt đầu điền các thông tin đó vào đúng vị trí trong trang này.
-{{% /notice %}}
+| Thông tin | Chi tiết |
+| --- | --- |
+| **Tiêu đề bài viết** | `[TODO: Tiêu đề Blog 2]` |
+| **Chủ đề** | `[TODO: Chủ đề AWS / Cloud]` |
+| **Nền tảng đăng** | `[TODO: AWS Study Group / Blog cá nhân]` |
+| **Đường dẫn ngoài** | `[TODO: Chèn URL bài viết trên AWS Study Group / Blog cá nhân]` |
 
-### Tóm tắt & Các điểm chính
+## 1. Các điểm chính
 - `[TODO: Ý chính 1]`
 - `[TODO: Ý chính 2]`
 - `[TODO: Ý chính 3]`
 
-### Hình ảnh / Sơ đồ minh họa
+## 2. Hình ảnh & Sơ đồ minh họa
 <!-- Bỏ comment và cập nhật đường dẫn khi có hình ảnh:
 ![Hình minh họa Blog 2](/images/blog2-illustration.png)
 -->
 
-### Code Snippet (nếu có)
+## 3. Code Snippets
 ```bash
-# TODO: Nội dung code hoặc lệnh CLI trong bài Blog 2 sẽ được điền khi bạn gửi tài nguyên
+# TODO: Nội dung code hoặc lệnh CLI trong bài Blog 2
 ```
-
-### Liên kết tham khảo
-- **Link bài viết:** `[TODO: Chèn URL bài viết trên AWS Study Group / Blog cá nhân]`

@@ -6,21 +6,23 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-{{% notice info %}}
-**[TODO - Chờ cập nhật tài nguyên]:** Khi bạn gửi thông tin công việc triển khai, ngày thực hiện, tài liệu tham khảo và kết quả của Tuần 10, tôi sẽ bắt đầu điền vào đúng vị trí trong trang này.
-{{% /notice %}}
+# Worklog Tuần 10
 
-### Mục tiêu tuần 10
-- `[Ghi mục tiêu tuần 10 vào đây...]`
+## 1. Mục tiêu tuần
+- Hoàn thiện tính năng upload ảnh món ăn trực tiếp lên **Amazon S3** riêng tư qua Presigned URL và chỉnh sửa thực đơn trực quan.
+- Xây dựng tài liệu kỹ thuật dự án (`docs/guide.md`, `README.md`), kiểm thử tự động với Vitest và khởi tạo website báo cáo thực tập Hugo.
 
-### Công việc triển khai trong tuần
-| Thứ | Công việc triển khai | Ngày bắt đầu (DD/MM/YYYY) | Ngày hoàn thành (DD/MM/YYYY) | Nguồn tài liệu / Tham khảo |
+## 2. Công việc triển khai
+
+| Thứ | Công việc triển khai | Ngày bắt đầu (DD/MM/YYYY) | Ngày hoàn thành (DD/MM/YYYY) | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| Thứ 2 | | | | |
-| Thứ 3 | | | | |
-| Thứ 4 | | | | |
-| Thứ 5 | | | | |
-| Thứ 6 | | | | |
+| Thứ 2 | • Phát triển tính năng upload ảnh món ăn trực tiếp lên S3 riêng tư qua Presigned URL<br>• Hoàn thiện giao diện thêm/sửa món trực quan trong trang Admin (`Add photo uploads and visual menu editing`) | 16/11/2026 | 16/11/2026 | [AUREL Restaurant Repo](https://github.com/ndthuy21/aurel-restaurant) |
+| Thứ 3 | • Lên văn phòng AWS, check-in đúng giờ<br>• Hoàn thiện tài liệu kỹ thuật `docs/guide.md` và sơ đồ kiến trúc AWS trên `README.md`<br>• Thiết lập website báo cáo thực tập Hugo (`fcj-caotrancatminh-workshop`) | 17/11/2026 | 17/11/2026 | [Workshop Portfolio Repo](https://github.com/catminh110/fcj-caotrancatminh-workshop) |
+| Thứ 4 | • Xây dựng phương án triển khai dự phòng qua AWS CodeCommit (`infra/artifacts.yaml`, `infra/amplify-codecommit.yaml`) không phụ thuộc GitHub token | 18/11/2026 | 18/11/2026 | — |
+| Thứ 5 | • Viết và chạy bộ unit/integration test bằng **Vitest** (`tests/`) cho các luồng xác thực, kiểm tra sức chứa đặt bàn và DynamoDB mock | 19/11/2026 | 19/11/2026 | — |
+| Thứ 6 | • Chạy kiểm thử tự động `pnpm check` và `pnpm test:smoke` để xác minh toàn bộ luồng hoạt động ổn định trên bản production cục bộ | 20/11/2026 | 20/11/2026 | — |
 
-### Kết quả đạt được tuần 10
-- `[Ghi tóm tắt kết quả đạt được tuần 10...]`
+## 3. Kết quả đạt được
+- Bổ sung hoàn chỉnh tính năng quản lý ảnh món ăn trên Amazon S3 riêng tư bằng Presigned URLs và giao diện quản trị trực quan.
+- Hoàn thiện tài liệu kỹ thuật `docs/guide.md`, phương án triển khai dự phòng CodeCommit và khởi tạo xong khung website báo cáo Hugo.
+- Vượt qua toàn bộ các bài kiểm thử TypeScript, Vitest unit/integration tests và HTTP smoke tests (`pnpm check`, `pnpm test:smoke`).

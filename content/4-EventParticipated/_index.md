@@ -8,26 +8,22 @@ pre: " <b> 4. </b> "
 
 # Events Participated
 
-{{% notice info %}}
-**[TODO - Awaiting Resources]:** Once you provide details, notes, and photos from the AWS/tech events you attended, I will populate them into this section.
-{{% /notice %}}
+## Quick Navigation
 
-### [Event 1](4.1-event1/)
-&emsp;**Event Name:** `[TODO: Event 1 Name]`
+<div class="box-grid">
+  <a class="nav-box" href="4.1-event1/">
+    <div class="nav-box-header"><span class="nav-box-num">4.1</span><span class="nav-box-title">Event 1</span></div>
+    <p class="nav-box-desc">[TODO: Event 1 Name — Date &amp; Role]</p>
+  </a>
+  <a class="nav-box" href="4.2-event2/">
+    <div class="nav-box-header"><span class="nav-box-num">4.2</span><span class="nav-box-title">Event 2</span></div>
+    <p class="nav-box-desc">[TODO: Event 2 Name — Date &amp; Role]</p>
+  </a>
+</div>
 
-&emsp;**Date & Time:** `[TODO: DD/MM/YYYY]`
+## Events Summary Table
 
-&emsp;**Location:** `[TODO: Event Location]`
-
-&emsp;**Role:** `[TODO: Attendee / Support / Speaker]`
-
----
-
-### [Event 2](4.2-event2/)
-&emsp;**Event Name:** `[TODO: Event 2 Name]`
-
-&emsp;**Date & Time:** `[TODO: DD/MM/YYYY]`
-
-&emsp;**Location:** `[TODO: Event Location]`
-
-&emsp;**Role:** `[TODO: Attendee / Support / Speaker]`
+| Event | Date & Time | Location | Role | Details |
+| --- | --- | --- | --- | --- |
+| `[TODO: Event 1 Name]` | `[TODO: DD/MM/YYYY]` | `[TODO: Location]` | `[TODO: Attendee / Support / Speaker]` | [View](4.1-event1/) |
+| `[TODO: Event 2 Name]` | `[TODO: DD/MM/YYYY]` | `[TODO: Location]` | `[TODO: Attendee / Support / Speaker]` | [View](4.2-event2/) |

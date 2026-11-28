@@ -8,14 +8,17 @@ pre: " <b> 6. </b> "
 
 # Self-Assessment
 
-{{% notice info %}}
-**Author:** Cao Trần Cát Minh  
-**[TODO - Awaiting Resources]:** Once you provide your self-evaluation details and internship summary, I will populate this section accordingly.
-{{% /notice %}}
+## Internship Summary
 
-During my internship at **`[TODO: Company/Organization Name]`** from **`[TODO: Start Date]`** to **`[TODO: End Date]`**, I worked on **`[TODO: Main Project / Workshop Topic]`** and developed practical skills in **`[TODO: Key Technical & Soft Skills]`**.
+| Field | Details |
+| --- | --- |
+| **Organization** | FPTU x FCAJ OJT |
+| **Position** | Workforce Bootcamp - First Cloud AI Journey |
+| **Duration** | 14/09/2026 – 14/12/2026 |
+| **Main Topic** | `[TODO: Main Project / Workshop Topic]` |
+| **Key Skills** | `[TODO: Key Technical & Soft Skills]` |
 
-### Evaluation Criteria
+## Evaluation Criteria (12 Items)
 
 | No. | Criteria | Description | Good | Fair | Average |
 | --- | --- | --- | --- | --- | --- |
@@ -32,7 +35,7 @@ During my internship at **`[TODO: Company/Organization Name]`** from **`[TODO: S
 | 11 | **Contribution to project/team** | Deliverable impact, initiative, and team contribution | ☐ | ☐ | ☐ |
 | 12 | **Overall** | Overall evaluation of the internship period | ☐ | ☐ | ☐ |
 
-### Areas for Improvement
+## Areas for Improvement
 - `[TODO: Area 1]`
 - `[TODO: Area 2]`
 - `[TODO: Area 3]`

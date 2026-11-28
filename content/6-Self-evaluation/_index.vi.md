@@ -8,14 +8,17 @@ pre: " <b> 6. </b> "
 
 # Tự đánh giá
 
-{{% notice info %}}
-**Tác giả:** Cao Trần Cát Minh  
-**[TODO - Chờ cập nhật tài nguyên]:** Khi bạn gửi nội dung tự đánh giá và tổng kết quá trình thực tập, tôi sẽ bắt đầu điền các thông tin đó vào đúng vị trí trong trang này.
-{{% /notice %}}
+## Thông tin thực tập
 
-Trong thời gian thực tập tại **`[TODO: Tên công ty/tổ chức]`** từ **`[TODO: Ngày bắt đầu]`** đến **`[TODO: Ngày kết thúc]`**, tôi đã tham gia thực hiện **`[TODO: Dự án / Chủ đề Workshop chính]`** và rèn luyện các kỹ năng **`[TODO: Kỹ năng chuyên môn & kỹ năng mềm]`**.
+| Thông tin | Chi tiết |
+| --- | --- |
+| **Đơn vị thực tập** | FPTU x FCAJ OJT |
+| **Vị trí** | Workforce Bootcamp - First Cloud AI Journey |
+| **Thời gian** | 14/09/2026 – 14/12/2026 |
+| **Dự án / Chủ đề chính** | `[TODO: Dự án / Chủ đề Workshop chính]` |
+| **Kỹ năng rèn luyện** | `[TODO: Kỹ năng chuyên môn & kỹ năng mềm]` |
 
-### Bảng tiêu chí tự đánh giá
+## Bảng tiêu chí đánh giá (12 mục)
 
 | STT | Tiêu chí | Mô tả | Tốt | Khá | Trung bình |
 | --- | --- | --- | --- | --- | --- |
@@ -32,7 +35,7 @@ Trong thời gian thực tập tại **`[TODO: Tên công ty/tổ chức]`** t�
 | 11 | **Đóng góp vào dự án/tổ chức** | Hiệu quả đầu ra, sáng kiến cải tiến và mức độ đóng góp | ☐ | ☐ | ☐ |
 | 12 | **Tổng thể** | Đánh giá chung toàn bộ quá trình thực tập | ☐ | ☐ | ☐ |
 
-### Điểm cần cải thiện
+## Điểm cần cải thiện
 - `[TODO: Điểm cần cải thiện 1]`
 - `[TODO: Điểm cần cải thiện 2]`
 - `[TODO: Điểm cần cải thiện 3]`

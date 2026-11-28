@@ -8,28 +8,39 @@ pre: " <b> 1. </b> "
 
 # AWS Internship Worklog (12 Weeks)
 
-{{% notice info %}}
-**Author:** Cao Trần Cát Minh  
-Daily progress and task tracking template for the 12-week AWS internship. Tasks, dates, references, and achievements will be populated based on actual progress.  
-**[TODO - Awaiting Resources]:** Once you send the completed worklog entries or updated CSV file, I will populate each week's worklog accordingly.
-{{% /notice %}}
+- **Author:** Cao Trần Cát Minh
+- **Worklog Template (CSV):** [Download AWS 12-Week Worklog Template (CSV)](/files/1-Worklog/worklog-12-tuan-template.csv)
 
-### Attached Worklog Template
-- [Download AWS 12-Week Worklog Template (CSV)](/files/1-Worklog/worklog-12-tuan-template.csv)
+## Quick Week Navigation
 
-### 12-Week Summary Table
+<div class="box-grid-4">
+  <a class="nav-box" href="1.1-week1/"><div class="nav-box-header"><span class="nav-box-num">W01</span><span class="nav-box-title">Week 1</span></div></a>
+  <a class="nav-box" href="1.2-week2/"><div class="nav-box-header"><span class="nav-box-num">W02</span><span class="nav-box-title">Week 2</span></div></a>
+  <a class="nav-box" href="1.3-week3/"><div class="nav-box-header"><span class="nav-box-num">W03</span><span class="nav-box-title">Week 3</span></div></a>
+  <a class="nav-box" href="1.4-week4/"><div class="nav-box-header"><span class="nav-box-num">W04</span><span class="nav-box-title">Week 4</span></div></a>
+  <a class="nav-box" href="1.5-week5/"><div class="nav-box-header"><span class="nav-box-num">W05</span><span class="nav-box-title">Week 5</span></div></a>
+  <a class="nav-box" href="1.6-week6/"><div class="nav-box-header"><span class="nav-box-num">W06</span><span class="nav-box-title">Week 6</span></div></a>
+  <a class="nav-box" href="1.7-week7/"><div class="nav-box-header"><span class="nav-box-num">W07</span><span class="nav-box-title">Week 7</span></div></a>
+  <a class="nav-box" href="1.8-week8/"><div class="nav-box-header"><span class="nav-box-num">W08</span><span class="nav-box-title">Week 8</span></div></a>
+  <a class="nav-box" href="1.9-week9/"><div class="nav-box-header"><span class="nav-box-num">W09</span><span class="nav-box-title">Week 9</span></div></a>
+  <a class="nav-box" href="1.10-week10/"><div class="nav-box-header"><span class="nav-box-num">W10</span><span class="nav-box-title">Week 10</span></div></a>
+  <a class="nav-box" href="1.11-week11/"><div class="nav-box-header"><span class="nav-box-num">W11</span><span class="nav-box-title">Week 11</span></div></a>
+  <a class="nav-box" href="1.12-week12/"><div class="nav-box-header"><span class="nav-box-num">W12</span><span class="nav-box-title">Week 12</span></div></a>
+</div>
 
-| Week | Weekly Objectives | Achievements | Details |
+## 12-Week Summary Table
+
+| Week | Weekly Objectives | Key Achievements | Details |
 | --- | --- | --- | --- |
-| Week 1 | `[Enter Week 1 objectives here...]` | `[Summarize Week 1 achievements here...]` | [Week 1](1.1-week1/) |
-| Week 2 | `[Enter Week 2 objectives here...]` | `[Summarize Week 2 achievements here...]` | [Week 2](1.2-week2/) |
-| Week 3 | `[Enter Week 3 objectives here...]` | `[Summarize Week 3 achievements here...]` | [Week 3](1.3-week3/) |
-| Week 4 | `[Enter Week 4 objectives here...]` | `[Summarize Week 4 achievements here...]` | [Week 4](1.4-week4/) |
-| Week 5 | `[Enter Week 5 objectives here...]` | `[Summarize Week 5 achievements here...]` | [Week 5](1.5-week5/) |
-| Week 6 | `[Enter Week 6 objectives here...]` | `[Summarize Week 6 achievements here...]` | [Week 6](1.6-week6/) |
-| Week 7 | `[Enter Week 7 objectives here...]` | `[Summarize Week 7 achievements here...]` | [Week 7](1.7-week7/) |
-| Week 8 | `[Enter Week 8 objectives here...]` | `[Summarize Week 8 achievements here...]` | [Week 8](1.8-week8/) |
-| Week 9 | `[Enter Week 9 objectives here...]` | `[Summarize Week 9 achievements here...]` | [Week 9](1.9-week9/) |
-| Week 10 | `[Enter Week 10 objectives here...]` | `[Summarize Week 10 achievements here...]` | [Week 10](1.10-week10/) |
-| Week 11 | `[Enter Week 11 objectives here...]` | `[Summarize Week 11 achievements here...]` | [Week 11](1.11-week11/) |
-| Week 12 | `[Enter Week 12 objectives here...]` | `[Summarize Week 12 achievements here...]` | [Week 12](1.12-week12/) |
+| Week 1 | Understand AWS HCM rules, form team, create AWS & FCAJ accounts | Activated AWS/FCAJ accounts, formed a 4-member team, set up work environment | [Week 1](1.1-week1/) |
+| Week 2 | On-site AWS onboarding (`21/09`), claim $200 credit, set up IAM/Budgets/CLI & Module 1 | Completed 5 tasks for $200 credit, configured IAM User/MFA, Budgets, AWS CLI & AWS fundamentals | [Week 2](1.2-week2/) |
+| Week 3 | Learn AWS networking (VPC, IGW/NAT, SG/NACL), office check-in (`01/10`) & pick project | Completed VPC/Peering labs, cleaned up resources & selected **AUREL · Dining & Wine** Serverless app | [Week 3](1.3-week3/) |
+| Week 4 | Study Compute services (EC2, ALB, Auto Scaling, Lambda/API Gateway) & check-in (`05/10`) | Practiced EC2/User Data, chose Serverless architecture for AUREL & documented functional flows | [Week 4](1.4-week4/) |
+| Week 5 | Study Storage (EBS/EFS/S3), S3 Presigned URLs, check-in (`14/10`) & scaffold AUREL | Mastered S3/Presigned URLs, initialized Next.js 15 dark/gold app, 100 dishes & Proposal draft | [Week 5](1.5-week5/) |
+| Week 6 | Study Databases (RDS, DynamoDB), Single-Table modeling & office check-in (`23/10`) | Built local `FileStore` (`.data/aurel.json`) and finalized DynamoDB Single-Table schema (`pk`/`sk`, TTL) | [Week 6](1.6-week6/) |
+| Week 7 | Build AUREL guest UI & learn Cognito User Pool, JWT Authorizer, AWS SAM | Built `/`, `/about`, `/gallery`, `/menu`, `/reservation`, `/contact` with Zod & drafted `infra/template.yaml` | [Week 7](1.7-week7/) |
+| Week 8 | Implement Lambda backend, `DynamoStore`, Cognito BFF, SES, CloudWatch & check-in (`04/11`) | Finished Lambda/DynamoDB APIs, Cognito `HttpOnly` `admin` auth, SES emails & rate limiting | [Week 8](1.8-week8/) |
+| Week 9 | Package for production, deploy SAM (`10/11`), connect Amplify Hosting & review (`14/11`) | Deployed `aurel-backend` (`ap-southeast-1`), launched Amplify demo & completed team progress review | [Week 9](1.9-week9/) |
+| Week 10 | Private S3 photo uploads, technical docs, Vitest/smoke testing & check-in (`17/11`) | Delivered S3 uploads, `docs/guide.md`, CodeCommit path, passed `pnpm check` & `pnpm test:smoke` | [Week 10](1.10-week10/) |
+| Week 11 | End-to-end live AWS testing, security/CloudWatch verification & Proposal/Workshop writing | Verified live Amplify demo, RBAC/CORS/CloudWatch logs & authored Proposal, Workshop, Blogs | [Week 11](1.11-week11/) |
+| Week 12 | Document AWS cleanup, synchronize bilingual Hugo site & rehearse final OJT defense | Completed `Retain` resource cleanup guide, published GitHub Pages & concluded OJT presentation prep | [Week 12](1.12-week12/) |
