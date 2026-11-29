@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "hugo",
+  "installCommand": "[ -f themes/hugo-theme-learn/theme.toml ] || (rm -rf themes/hugo-theme-learn && git clone --depth 1 https://github.com/matcornic/hugo-theme-learn.git themes/hugo-theme-learn)",
+  "buildCommand": "[ \"$VERCEL_ENV\" = production ] && U=$VERCEL_PROJECT_PRODUCTION_URL || U=$VERCEL_URL; hugo --gc --minify -b \"${U:+https://$U/}${U:-/}\"",
+  "outputDirectory": "public",
+  "build": {
+    "env": {
+      "HUGO_VERSION": "0.134.3"
+    }
+  }
+}
