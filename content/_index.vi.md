@@ -47,7 +47,7 @@ Trang này lưu lại kỳ thực tập OJT 12 tuần của mình tại chương
   </a>
   <a class="nav-box" href="4-eventparticipated/">
     <div class="nav-box-header"><span class="nav-box-num">04</span><span class="nav-box-title">Các sự kiện đã tham gia</span></div>
-    <p class="nav-box-desc">Ghi chú và ảnh check-in từ 3 sự kiện AWS tại tòa nhà Bitexco TP.HCM.</p>
+    <p class="nav-box-desc">Ghi chú và ảnh check-in từ 4 sự kiện AWS tại tòa nhà Bitexco TP.HCM.</p>
   </a>
   <a class="nav-box" href="5-workshop/">
     <div class="nav-box-header"><span class="nav-box-num">05</span><span class="nav-box-title">AWS Workshop</span></div>

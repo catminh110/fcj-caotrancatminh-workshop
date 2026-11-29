@@ -8,7 +8,7 @@ chapter: false
 
 # AWS Cloud Workshop & Internship Report
 
-This site records my 12-week OJT internship with the First Cloud AI Journey program (`14/09/2026` to `14/12/2026`), including weekly worklogs, three AWS Study Group blog posts, notes from three in-person AWS events in Ho Chi Minh City, and the hands-on workshop guide for **AUREL · Dining & Wine**, built on AWS with team **FantasticFive**.
+This site records my 12-week OJT internship with the First Cloud AI Journey program (`14/09/2026` to `14/12/2026`), including weekly worklogs, three AWS Study Group blog posts, notes from four in-person AWS events in Ho Chi Minh City, and the hands-on workshop guide for **AUREL · Dining & Wine**, built on AWS with team **FantasticFive**.
 
 ## Author profile
 
@@ -47,7 +47,7 @@ This site records my 12-week OJT internship with the First Cloud AI Journey prog
   </a>
   <a class="nav-box" href="4-eventparticipated/">
     <div class="nav-box-header"><span class="nav-box-num">04</span><span class="nav-box-title">Events Participated</span></div>
-    <p class="nav-box-desc">Session notes and check-in photos from three AWS events at Bitexco Tower HCMC.</p>
+    <p class="nav-box-desc">Session notes and check-in photos from four AWS events at Bitexco Tower HCMC.</p>
   </a>
   <a class="nav-box" href="5-workshop/">
     <div class="nav-box-header"><span class="nav-box-num">05</span><span class="nav-box-title">AWS Workshop</span></div>

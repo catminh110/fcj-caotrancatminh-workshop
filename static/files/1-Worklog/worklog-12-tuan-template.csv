@@ -116,7 +116,7 @@ Tuần 8,"1. Phát triển backend AWS Lambda và lớp lưu trữ Amazon Dynamo
 Tuần 9,"1. Đóng gói ứng dụng cho môi trường production và viết các script triển khai tự động
 2. Triển khai backend bằng AWS SAM (ap-southeast-1) và đưa frontend lên AWS Amplify Hosting",Thứ 2,Viết các script vận hành: đóng gói bundle Lambda (scripts/build-lambda.mjs), nạp 100 món lên DynamoDB (scripts/seed-aws.mjs) và tạo admin Cognito (scripts/create-admin.mjs),09/11/2026,09/11/2026,,"- Triển khai thành công toàn bộ backend Serverless (aurel-backend) lên region ap-southeast-1 bằng AWS SAM và nạp dữ liệu 100 món lên DynamoDB
 - Đưa frontend Next.js lên AWS Amplify Hosting thành công kèm biến môi trường SSR và CORS đồng bộ
-- Hoàn thành buổi review tiến độ tại văn phòng AWS vào Thứ 7 (14/11/2026)"
+- Hoàn thành buổi review tiến độ tại văn phòng AWS và dự FCAJ x FPTU Cloud Mastery #1 (14/11/2026)"
 ,,Thứ 3,"- Lên văn phòng AWS, check-in/check-out đúng giờ
 - Cùng nhóm chạy sam validate, sam build và sam deploy --guided triển khai stack aurel-backend lên ap-southeast-1",10/11/2026,10/11/2026,https://docs.aws.amazon.com/serverless-application-model/,
 ,,Thứ 4,"- Đóng gói bản phát hành của dự án (Package AUREL restaurant for production deployment)
@@ -124,7 +124,7 @@ Tuần 9,"1. Đóng gói ứng dụng cho môi trường production và viết c
 ,,Thứ 5,"- Kết nối repository với AWS Amplify Hosting, cấu hình biến môi trường SSR (scripts/amplify-env.mjs)
 - Cập nhật lại FrontendOrigin cho CORS của API Gateway và S3",12/11/2026,12/11/2026,https://main.d2rkhtb7c0k5r7.amplifyapp.com/,
 ,,Thứ 6,"- Kiểm tra hoạt động thực tế của hệ thống trên domain Amplify
-- Thứ 7 (14/11/2026): Lên văn phòng AWS check-in, tham gia buổi sinh hoạt và review tiến độ cùng nhóm",13/11/2026,14/11/2026,,
+- Thứ 7 (14/11/2026): Lên văn phòng AWS check-in, tham dự FCAJ x FPTU Cloud Mastery #1 (AI From Scratch) và review tiến độ cùng nhóm",13/11/2026,14/11/2026,,
 Tuần 10,"1. Hoàn thiện tính năng upload ảnh món ăn lên Amazon S3 riêng tư qua Presigned URL và chỉnh sửa thực đơn trực quan
 2. Xây dựng tài liệu kỹ thuật dự án, kiểm thử tự động với Vitest và khởi tạo website báo cáo thực tập Hugo",Thứ 2,"- Phát triển tính năng upload ảnh món ăn trực tiếp lên S3 riêng tư qua Presigned URL
 - Hoàn thiện giao diện thêm/sửa món trực quan trong trang Admin (Add photo uploads and visual menu editing)",16/11/2026,16/11/2026,https://github.com/ndthuy21/aurel-restaurant,"- Hoàn thành tính năng quản lý ảnh món ăn trên Amazon S3 riêng tư bằng Presigned URLs
