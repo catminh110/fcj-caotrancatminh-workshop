@@ -63,4 +63,4 @@ The operating budget is USD 12.17/month, with a 25% contingency budget of USD 15
 
 Cost controls include on-demand capacity, scoped service access, lifecycle expiry for demonstration uploads, defined log retention and resource cleanup after the lab.
 
-[Live application](https://main.d2rkhtb7c0k5r7.amplifyapp.com/) · [Bilingual report](https://catminh110.github.io/fcj-caotrancatminh-workshop/vi/) · [Application source](https://github.com/ndthuy21/aurel-restaurant) · [Cost evidence](https://catminh110.github.io/fcj-caotrancatminh-workshop/vi/5-workshop/5.10-cost/) · [Architecture XML](https://catminh110.github.io/fcj-caotrancatminh-workshop/files/5-Workshop/architecture/AUREL-Architecture.xml)
+[Live application](https://main.d2rkhtb7c0k5r7.amplifyapp.com/) · [Bilingual report](https://fcj-caotrancatminh-workshop.vercel.app/vi/) · [Application source](https://github.com/ndthuy21/aurel-restaurant) · [Cost evidence](https://fcj-caotrancatminh-workshop.vercel.app/vi/5-workshop/5.10-cost/) · [Architecture XML](https://fcj-caotrancatminh-workshop.vercel.app/files/5-Workshop/architecture/AUREL-Architecture.xml)

@@ -31,7 +31,7 @@ pre: " <b> 5.14. </b> "
 | Field | Submission value |
 | --- | --- |
 | Workshop name | `AUREL: AWS Serverless Restaurant Platform` |
-| Workshop / Portfolio link | [https://fcj-caotrancatminh-workshop.vercel.app/](https://fcj-caotrancatminh-workshop.vercel.app/) · [https://catminh110.github.io/fcj-caotrancatminh-workshop/](https://catminh110.github.io/fcj-caotrancatminh-workshop/) |
+| Workshop / Portfolio link | [https://fcj-caotrancatminh-workshop.vercel.app/](https://fcj-caotrancatminh-workshop.vercel.app/) |
 | Production link (Live Demo) | [https://main.d2rkhtb7c0k5r7.amplifyapp.com/](https://main.d2rkhtb7c0k5r7.amplifyapp.com/) |
 | Portfolio Repository | [https://github.com/catminh110/fcj-caotrancatminh-workshop](https://github.com/catminh110/fcj-caotrancatminh-workshop) |
 | Application Source Code | [https://github.com/ndthuy21/aurel-restaurant](https://github.com/ndthuy21/aurel-restaurant) |
