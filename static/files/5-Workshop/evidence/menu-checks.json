@@ -1,0 +1,7 @@
+{
+  "publicApiRows": 100,
+  "adminApiRows": 100,
+  "livePhotoFiles": 100,
+  "pages": 7,
+  "checks": "HTTP/asset/authentication checks only; no browser UI automation in this update."
+}

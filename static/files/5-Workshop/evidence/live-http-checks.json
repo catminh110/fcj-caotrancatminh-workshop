@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-11-03T09:46:39.206581+00:00",
+  "checks": [
+    {
+      "name": "page /",
+      "status": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "page /menu",
+      "status": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "page /gallery",
+      "status": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "page /about",
+      "status": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "page /contact",
+      "status": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "page /reservation",
+      "status": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "page /admin",
+      "status": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "public menu",
+      "status": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "public menu contains 100 dishes",
+      "pass": true,
+      "count": 100
+    },
+    {
+      "name": "admin without token",
+      "status": 401,
+      "expected": 401,
+      "pass": true
+    },
+    {
+      "name": "reservation empty body",
+      "status": 400,
+      "expected": 400,
+      "pass": true
+    },
+    {
+      "name": "reservation malformed JSON",
+      "status": 400,
+      "expected": 400,
+      "pass": true
+    },
+    {
+      "name": "menu allowed origin",
+      "status": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "menu foreign origin",
+      "status": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "CORS exact origin allowlist",
+      "pass": true
+    }
+  ],
+  "method": "HTTP only; no browser UI or load test; no valid forms written."
+}

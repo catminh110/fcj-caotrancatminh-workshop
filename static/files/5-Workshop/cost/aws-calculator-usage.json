@@ -1,0 +1,306 @@
+{
+  "source": "AWS Pricing Calculator ListWorkloadEstimateUsage; usageAccountId omitted",
+  "estimateId": "5c91cb04-0f41-436d-ae5f-72733aa95e31",
+  "items": [
+    {
+      "serviceCode": "AmazonS3",
+      "usageType": "APS1-Requests-Tier1",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "006acfe7-869c-4847-a4b7-c4baefe80db1",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "Requests",
+        "amount": 1000.0
+      },
+      "cost": 0.005,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonSES",
+      "usageType": "APS1-Essentials-Message",
+      "operation": "Processing",
+      "location": "ap-southeast-1",
+      "id": "0ad98d7e-e3c6-404d-8a61-11954977c168",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "Count",
+        "amount": 1000.0
+      },
+      "cost": 0.16,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonDynamoDB",
+      "usageType": "APS1-TimedPITRStorage-ByteHrs",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "1a062ba1-6b98-4c79-aee4-2d5fc26f89cb",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "GB-Mo",
+        "amount": 0.1
+      },
+      "cost": 0.0228,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonDynamoDB",
+      "usageType": "APS1-WriteRequestUnits",
+      "operation": "PayPerRequestThroughput",
+      "location": "ap-southeast-1",
+      "id": "33963ba3-0958-4a6f-8ffe-c7f6f0658467",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "WriteRequestUnits",
+        "amount": 20000.0
+      },
+      "cost": 0.0142,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AWSAmplify",
+      "usageType": "APS1-HostingComputeRequestCount",
+      "operation": "HostingComputeRequestCount",
+      "location": "ap-southeast-1",
+      "id": "392913e5-fe37-4754-9c45-d7e08b7589d1",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "Requests",
+        "amount": 110000.0
+      },
+      "cost": 0.033,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AWSLambda",
+      "usageType": "APS1-Lambda-GB-Second-ARM",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "6c5f3da1-9045-45c1-8f00-ac45eb61540d",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "Lambda-GB-Second",
+        "amount": 5000.0
+      },
+      "cost": 0.066667,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonS3",
+      "usageType": "APS1-TimedStorage-ByteHrs",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "77a10d19-220e-4da5-8589-0fe7a9b17d84",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "GB-Mo",
+        "amount": 2.0
+      },
+      "cost": 0.05,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonCloudWatch",
+      "usageType": "APS1-DataProcessing-Bytes",
+      "operation": "PutLogEvents",
+      "location": "ap-southeast-1",
+      "id": "793179bc-3552-4396-9d35-1b38feef21ed",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "GB",
+        "amount": 0.25
+      },
+      "cost": 0.175,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AWSAmplify",
+      "usageType": "APS1-DataTransferOut",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "8d38d215-14d4-4a97-b189-4eadc90d4a19",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "GigaBytes",
+        "amount": 21.0
+      },
+      "cost": 3.15,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonS3",
+      "usageType": "APS1-Requests-Tier2",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "8d6de350-9a36-4b31-87b1-95e6ee35a443",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "Requests",
+        "amount": 10000.0
+      },
+      "cost": 0.004,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AWSAmplify",
+      "usageType": "APS1-HostingComputeRequestDuration",
+      "operation": "HostingComputeRequestDuration",
+      "location": "ap-southeast-1",
+      "id": "a264f737-9b34-46ec-9e99-726849ce70f4",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "GB-Seconds",
+        "amount": 11000.0
+      },
+      "cost": 0.6111116,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonCloudWatch",
+      "usageType": "APS1-CW:AlarmMonitorUsage",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "bd3d7824-930e-45ba-8817-2ffc05ab5853",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "Alarms",
+        "amount": 4.0
+      },
+      "cost": 0.4,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AWSLambda",
+      "usageType": "APS1-Request",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "c2dacc5e-c2f5-48cb-ac86-489f4f863135",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "Request",
+        "amount": 100000.0
+      },
+      "cost": 0.02,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonDynamoDB",
+      "usageType": "APS1-ReadRequestUnits",
+      "operation": "PayPerRequestThroughput",
+      "location": "ap-southeast-1",
+      "id": "cbf1e089-c1e4-42be-9d16-1f057c9a6b36",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "ReadRequestUnits",
+        "amount": 3200000.0
+      },
+      "cost": 0.456,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AWSAmplify",
+      "usageType": "APS1-DataStorage",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "d56bed68-1ce8-4c87-898a-e122cce6e27a",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "GigaBytes",
+        "amount": 1.1
+      },
+      "cost": 0.0253,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AWSAmplify",
+      "usageType": "APS1-BuildDuration",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "dfbb2410-55f0-4c93-805c-e2076ccaa977",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "minutes",
+        "amount": 60.0
+      },
+      "cost": 0.6,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonCognito",
+      "usageType": "APS1-CognitoEssentialsMAU",
+      "operation": "CognitoEssentialsOperation",
+      "location": "ap-southeast-1",
+      "id": "e20b7db1-96d5-4cf8-9c04-fa7a31ef778f",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "CognitoUserPoolsMAU",
+        "amount": 5.0
+      },
+      "cost": 0.075,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonDynamoDB",
+      "usageType": "APS1-TimedStorage-ByteHrs",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "eb3c3bd3-eff2-4b22-b53a-ce817a6523a6",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "GB-Mo",
+        "amount": 0.1
+      },
+      "cost": 0.0,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonApiGateway",
+      "usageType": "APS1-ApiGatewayHttpRequest",
+      "operation": "ApiGatewayHttpApi",
+      "location": "ap-southeast-1",
+      "id": "ed9d5eac-7a13-4238-9ba5-b06edaeb8a53",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "Requests",
+        "amount": 100000.0
+      },
+      "cost": 0.125,
+      "currency": "USD",
+      "status": "VALID"
+    },
+    {
+      "serviceCode": "AmazonCloudWatch",
+      "usageType": "APS1-TimedStorage-ByteHrs",
+      "operation": "",
+      "location": "ap-southeast-1",
+      "id": "fea6f6cd-d9a8-4f74-8c2d-85658062c783",
+      "group": "AUREL",
+      "quantity": {
+        "unit": "GB-Mo",
+        "amount": 0.1
+      },
+      "cost": 0.003,
+      "currency": "USD",
+      "status": "VALID"
+    }
+  ]
+}

@@ -171,6 +171,7 @@ select[multiple="multiple"]:focus {
 }
 
 #top-bar {
+  position: relative;
   max-width: 1020px;
   margin: 0 auto 1rem auto;
   background: var(--SURFACE-color) !important;
@@ -187,6 +188,7 @@ select[multiple="multiple"]:focus {
 }
 
 #body #breadcrumbs {
+  order: 1;
   position: static !important;
   top: auto !important;
   transform: none !important;
@@ -204,7 +206,31 @@ select[multiple="multiple"]:focus {
   white-space: nowrap;
 }
 
+#toc-menu {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  color: #475569;
+  transition: color 0.15s ease;
+}
+
+#toc-menu:hover {
+  color: #0f172a;
+}
+
+#top-bar .progress {
+  top: calc(100% + 4px);
+  left: 0;
+  max-width: min(440px, 90vw);
+  background: var(--SURFACE-color);
+  border: 1px solid var(--BORDER-color);
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+  z-index: 300;
+}
+
 #top-github-link {
+  order: 2;
   position: static !important;
   top: auto !important;
   transform: none !important;
@@ -220,6 +246,7 @@ select[multiple="multiple"]:focus {
   border-radius: 4px;
   padding: 2rem 2.5rem;
   box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  overflow-x: auto;
 }
 
 #body img {
@@ -590,12 +617,25 @@ select[multiple="multiple"]:focus {
 
 .profile-box > * {
   min-width: 0;
-  overflow-x: auto;
 }
 
 .profile-box table {
+  width: 100%;
+  table-layout: fixed;
   margin: 0 !important;
   min-width: 0;
+}
+
+.profile-box th:first-child,
+.profile-box td:first-child {
+  width: 34%;
+}
+
+.profile-box th,
+.profile-box td,
+.profile-box code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 /* Tables */
@@ -634,6 +674,7 @@ tbody tr:hover {
 
 td a {
   word-break: normal;
+  overflow-wrap: anywhere;
 }
 
 /* Callouts & Blockquotes */

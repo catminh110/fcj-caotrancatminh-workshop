@@ -1,71 +1,96 @@
 ---
-title: "Workshop"
+title: "AWS Cloud Workshop: Xây dựng ứng dụng nhà hàng Serverless có thể tái lập"
+menuTitle: "Workshop"
 date: 2026-01-01
 weight: 5
 chapter: false
 pre: " <b> 5. </b> "
 ---
 
-# AWS Cloud Workshop
-
-## Thông tin chung
-
 | Hạng mục | Chi tiết |
 | --- | --- |
-| **Tiêu đề Workshop** | `[TODO: Tiêu đề AWS Workshop]` |
-| **Tác giả** | Cao Trần Cát Minh |
-| **AWS Region sử dụng** | `[TODO: Ví dụ ap-southeast-1 / us-east-1]` |
-| **Dịch vụ AWS chính** | `[TODO: Liệt kê các dịch vụ AWS cốt lõi]` |
-| **Thư mục file đính kèm** | `static/files/5-Workshop/` |
+| Chủ đề Workshop | AUREL: Serverless Restaurant Platform |
+| Tác giả / Nhóm | Cao Trần Cát Minh, Nhóm FantasticFive |
+| AWS Region | Asia Pacific (Singapore), `ap-southeast-1` |
+| Dịch vụ AWS chính | AWS Amplify Hosting, Amazon API Gateway (HTTP API), AWS Lambda, Amazon DynamoDB, Amazon S3, Amazon Cognito, Amazon SES, Amazon CloudWatch, AWS CodeCommit, AWS SAM / CloudFormation |
+| Live Demo | [https://main.d2rkhtb7c0k5r7.amplifyapp.com](https://main.d2rkhtb7c0k5r7.amplifyapp.com) |
+| Video Demo (YouTube) | [Dự án AWS Nhóm FantasticFive (4m21s)](https://youtu.be/_Dpp0RJAG_w) |
+| Mã nguồn ứng dụng | [github.com/ndthuy21/aurel-restaurant](https://github.com/ndthuy21/aurel-restaurant) |
 
-## Các phần trong Workshop
+## Tổng quan
+
+Trong bài Workshop này, nhóm mình dùng chính sản phẩm AUREL · Dining & Wine đang chạy trên AWS để làm bài thực hành từ bước chuẩn bị đến lúc dọn tài nguyên. Bạn có thể làm theo từng bước: chuẩn bị tài khoản, xem kiến trúc và luồng dữ liệu, chạy kiểm thử local, triển khai backend bằng AWS SAM/CloudFormation, đưa frontend lên AWS Amplify, rà soát bảo mật Well-Architected, cấu hình CloudWatch Logs/Metrics/Alarms, dự toán chi phí COST trên AWS Pricing Calculator và xóa sạch các tài nguyên `Retain` sau khi chạy lab.
+
+## Danh mục các phần trong Workshop (5.1 đến 5.14)
 
 <div class="box-grid">
-  <a class="nav-box" href="5.1-workshop-overview/">
-    <div class="nav-box-header"><span class="nav-box-num">5.1</span><span class="nav-box-title">Tổng quan &amp; Kiến trúc</span></div>
-    <p class="nav-box-desc">Bối cảnh bài toán, sơ đồ kiến trúc AWS tổng thể và phân tích các thành phần chính.</p>
+  <a class="nav-box" href="5.1-overview/">
+    <div class="nav-box-header"><span class="nav-box-num">5.1</span><span class="nav-box-title">Tổng quan &amp; Tiêu chí</span></div>
+    <p class="nav-box-desc">Sản phẩm, người dùng, stack công nghệ, đầu ra và các giới hạn kỹ thuật cần nắm.</p>
   </a>
-  <a class="nav-box" href="5.2-prerequiste/">
-    <div class="nav-box-header"><span class="nav-box-num">5.2</span><span class="nav-box-title">Các bước chuẩn bị</span></div>
-    <p class="nav-box-desc">Tài khoản AWS, quyền IAM, cài đặt CLI/IaC và khởi tạo môi trường ban đầu.</p>
+  <a class="nav-box" href="5.2-prerequisites/">
+    <div class="nav-box-header"><span class="nav-box-num">5.2</span><span class="nav-box-title">Điều kiện tiên quyết</span></div>
+    <p class="nav-box-desc">Tài khoản AWS, quyền IAM/SSO, công cụ CLI/Node/pnpm và kiểm tra quota ban đầu.</p>
   </a>
-  <a class="nav-box" href="5.3-module-1/">
-    <div class="nav-box-header"><span class="nav-box-num">5.3</span><span class="nav-box-title">Module 1: Hạ tầng cốt lõi</span></div>
-    <p class="nav-box-desc">Thiết lập VPC, subnets, security groups, IAM roles và tài nguyên lưu trữ nền tảng.</p>
+  <a class="nav-box" href="5.3-architecture/">
+    <div class="nav-box-header"><span class="nav-box-num">5.3</span><span class="nav-box-title">Kiến trúc &amp; Luồng dữ liệu</span></div>
+    <p class="nav-box-desc">Sơ đồ chuẩn AWS, luồng khách/admin/S3 Presigned URL, mô hình DynamoDB Single-Table.</p>
   </a>
-  <a class="nav-box" href="5.4-module-2/">
-    <div class="nav-box-header"><span class="nav-box-num">5.4</span><span class="nav-box-title">Module 2: Triển khai dịch vụ</span></div>
-    <p class="nav-box-desc">Triển khai compute, container/serverless, cơ sở dữ liệu và ứng dụng.</p>
+  <a class="nav-box" href="5.4-local/">
+    <div class="nav-box-header"><span class="nav-box-num">5.4</span><span class="nav-box-title">Bước 1: Chạy &amp; Kiểm tra Local</span></div>
+    <p class="nav-box-desc">Thiết lập mã nguồn, biến môi trường cục bộ, Vitest, build và HTTP smoke tests.</p>
   </a>
-  <a class="nav-box" href="5.5-module-3/">
-    <div class="nav-box-header"><span class="nav-box-num">5.5</span><span class="nav-box-title">Module 3: Kiểm thử &amp; Bảo mật</span></div>
-    <p class="nav-box-desc">Kiểm thử đầu-cuối, giám sát CloudWatch, logs, cảnh báo và siết chặt bảo mật.</p>
+  <a class="nav-box" href="5.5-backend/">
+    <div class="nav-box-header"><span class="nav-box-num">5.5</span><span class="nav-box-title">Bước 2: Triển khai Backend</span></div>
+    <p class="nav-box-desc">Deploy CloudFormation/SAM, seed 100 món DynamoDB, tạo admin Cognito và kiểm chứng API.</p>
   </a>
-  <a class="nav-box" href="5.6-cleanup/">
-    <div class="nav-box-header"><span class="nav-box-num">5.6</span><span class="nav-box-title">Dọn dẹp tài nguyên</span></div>
-    <p class="nav-box-desc">Thứ tự xóa tài nguyên và script dọn dẹp để tránh phát sinh chi phí ngoài ý muốn.</p>
+  <a class="nav-box" href="5.6-frontend/">
+    <div class="nav-box-header"><span class="nav-box-num">5.6</span><span class="nav-box-title">Bước 3: Frontend &amp; CI/CD</span></div>
+    <p class="nav-box-desc">Triển khai Amplify Hosting, đồng bộ CORS/APP_ORIGIN và cấu hình biến môi trường SSR.</p>
+  </a>
+  <a class="nav-box" href="5.7-security/">
+    <div class="nav-box-header"><span class="nav-box-num">5.7</span><span class="nav-box-title">Bảo mật &amp; Well-Architected</span></div>
+    <p class="nav-box-desc">Cookie HttpOnly, JWT Authorizer, thu hẹp IAM runtime, S3 riêng tư và 6 trụ cột AWS.</p>
+  </a>
+  <a class="nav-box" href="5.8-validation/">
+    <div class="nav-box-header"><span class="nav-box-num">5.8</span><span class="nav-box-title">Kiểm thử &amp; Xác thực</span></div>
+    <p class="nav-box-desc">Kết quả kiểm thử tự động/AWS, request âm tính (400/401) và kịch bản thử tải/PITR.</p>
+  </a>
+  <a class="nav-box" href="5.9-operations/">
+    <div class="nav-box-header"><span class="nav-box-num">5.9</span><span class="nav-box-title">Logs, Metrics &amp; Runbook</span></div>
+    <p class="nav-box-desc">Cấu hình CloudWatch Dashboard, 4 cảnh báo (Alarms), API access logs và runbook sự cố.</p>
+  </a>
+  <a class="nav-box" href="5.10-cost/">
+    <div class="nav-box-header"><span class="nav-box-num">5.10</span><span class="nav-box-title">COST &amp; Tối ưu chi phí</span></div>
+    <p class="nav-box-desc">Dự toán chi tiết ($12.17/tháng), kết quả AWS Pricing Calculator ($6.00/tháng) và tối ưu.</p>
+  </a>
+  <a class="nav-box" href="5.11-cleanup/">
+    <div class="nav-box-header"><span class="nav-box-num">5.11</span><span class="nav-box-title">Dọn dẹp tài nguyên</span></div>
+    <p class="nav-box-desc">Trình tự xóa các stack và xử lý thủ công tài nguyên có DeletionPolicy: Retain.</p>
+  </a>
+  <a class="nav-box" href="5.12-demo/">
+    <div class="nav-box-header"><span class="nav-box-num">5.12</span><span class="nav-box-title">Demo &amp; Minh chứng</span></div>
+    <p class="nav-box-desc">Link sản phẩm chạy thật, video demo nhóm FantasticFive, kịch bản trình bày và JSON kiểm chứng.</p>
+  </a>
+  <a class="nav-box" href="5.13-reflection/">
+    <div class="nav-box-header"><span class="nav-box-num">5.13</span><span class="nav-box-title">Xử lý sự cố &amp; Bài học</span></div>
+    <p class="nav-box-desc">8 vấn đề kỹ thuật thực tế đã xử lý, bài học rút ra và lộ trình cải tiến tiếp theo.</p>
+  </a>
+  <a class="nav-box" href="5.14-submission/">
+    <div class="nav-box-header"><span class="nav-box-num">5.14</span><span class="nav-box-title">Hồ sơ nộp Workshop</span></div>
+    <p class="nav-box-desc">Tổng hợp thông tin nộp FCAJ Portal, file tóm tắt nhóm .md và kiến trúc .xml.</p>
   </a>
 </div>
 
-## Mục tiêu & Kiến trúc tổng thể
+## Sơ đồ kiến trúc tổng thể
 
-### Mục tiêu bài học
-- `[TODO: Mục tiêu 1]`
-- `[TODO: Mục tiêu 2]`
-- `[TODO: Mục tiêu 3]`
+![Kiến trúc website AUREL trên AWS Singapore](/images/5-Workshop/aurel-architecture.jpg)
 
-### Sơ đồ kiến trúc tổng thể
-- **Đường dẫn sơ đồ dự kiến:** `/images/5-Workshop/5.1-Workshop-overview/overall-architecture.png`
+## Tài nguyên và tệp đính kèm
 
-<!-- Bỏ comment và cập nhật tên file khi có sơ đồ kiến trúc:
-![Sơ đồ kiến trúc AWS tổng thể](/images/5-Workshop/5.1-Workshop-overview/overall-architecture.png)
--->
-
-## Tài nguyên & File đính kèm
-
-| Danh mục | Đường dẫn thư mục | Mô tả |
+| Danh mục | Tệp đính kèm | Mô tả |
 | --- | --- | --- |
-| **CloudFormation** | `static/files/5-Workshop/cloudformation/` | Template hạ tầng (`.yaml`, `.yml`, `.json`) |
-| **Terraform** | `static/files/5-Workshop/terraform/` | Mã nguồn Terraform và file biến `.tfvars` |
-| **Docker** | `static/files/5-Workshop/docker/` | `Dockerfile` và cấu hình `docker-compose.yml` |
-| **Scripts** | `static/files/5-Workshop/scripts/` | Script triển khai, kiểm thử và dọn dẹp tài nguyên |
+| SAM / CloudFormation | [template.yaml](/files/5-Workshop/cloudformation/template.yaml) · [artifacts.yaml](/files/5-Workshop/cloudformation/artifacts.yaml) · [amplify.yaml](/files/5-Workshop/cloudformation/amplify.yaml) · [amplify-codecommit.yaml](/files/5-Workshop/cloudformation/amplify-codecommit.yaml) · [observability.json](/files/5-Workshop/cloudformation/observability.json) | Template IaC cho backend, artifacts, Amplify và CloudWatch |
+| Kiến trúc | [AUREL-Architecture.xml](/files/5-Workshop/architecture/AUREL-Architecture.xml) · [AUREL-Architecture.drawio](/files/5-Workshop/architecture/AUREL-Architecture.drawio) · [AUREL-Monitoring.drawio](/files/5-Workshop/architecture/AUREL-Monitoring.drawio) | Sơ đồ kiến trúc XML nộp nhóm và tệp gốc draw.io |
+| Scripts | [bootstrap-admin.py](/files/5-Workshop/scripts/bootstrap-admin.py) · [configure-api-logs.py](/files/5-Workshop/scripts/configure-api-logs.py) · [create-calculator-estimate.py](/files/5-Workshop/scripts/create-calculator-estimate.py) | Script tạo admin Cognito, bật API logs và tái lập AWS Calculator |
+| Dự toán và hồ sơ | [aurel-cost-estimate.csv](/files/5-Workshop/cost/aurel-cost-estimate.csv) · [aws-calculator-results.csv](/files/5-Workshop/cost/aws-calculator-results.csv) · [AUREL-Project-Summary.md](/files/5-Workshop/submission/AUREL-Project-Summary.md) | Bảng dự toán chi phí, kết quả Pricing Calculator và tóm tắt nhóm `.md` |

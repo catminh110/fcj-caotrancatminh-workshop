@@ -1,0 +1,8 @@
+{
+  "galleryCards": 12,
+  "spacePhotos": 8,
+  "checkedPhotoAssets": 20,
+  "publicMenuRows": 100,
+  "pages": 7,
+  "method": "HTTP, server-rendered HTML, exact asset bytes; no browser interaction test in this turn."
+}

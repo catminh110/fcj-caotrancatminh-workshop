@@ -1,0 +1,162 @@
+[
+  {
+    "serviceCode": "AWSLambda",
+    "usageType": "APS1-Lambda-GB-Second-ARM",
+    "operation": "",
+    "amount": 5000,
+    "key": "line1",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AWSLambda",
+    "usageType": "APS1-Request",
+    "operation": "",
+    "amount": 100000,
+    "key": "line2",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonApiGateway",
+    "usageType": "APS1-ApiGatewayHttpRequest",
+    "operation": "ApiGatewayHttpApi",
+    "amount": 100000,
+    "key": "line3",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonDynamoDB",
+    "usageType": "APS1-ReadRequestUnits",
+    "operation": "PayPerRequestThroughput",
+    "amount": 3200000,
+    "key": "line4",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonDynamoDB",
+    "usageType": "APS1-WriteRequestUnits",
+    "operation": "PayPerRequestThroughput",
+    "amount": 20000,
+    "key": "line5",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonDynamoDB",
+    "usageType": "APS1-TimedStorage-ByteHrs",
+    "operation": "",
+    "amount": 0.1,
+    "key": "line6",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonDynamoDB",
+    "usageType": "APS1-TimedPITRStorage-ByteHrs",
+    "operation": "",
+    "amount": 0.1,
+    "key": "line7",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonS3",
+    "usageType": "APS1-TimedStorage-ByteHrs",
+    "operation": "",
+    "amount": 2,
+    "key": "line8",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonS3",
+    "usageType": "APS1-Requests-Tier1",
+    "operation": "",
+    "amount": 1000,
+    "key": "line9",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonS3",
+    "usageType": "APS1-Requests-Tier2",
+    "operation": "",
+    "amount": 10000,
+    "key": "line10",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonCognito",
+    "usageType": "APS1-CognitoEssentialsMAU",
+    "operation": "CognitoEssentialsOperation",
+    "amount": 5,
+    "key": "line11",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonSES",
+    "usageType": "APS1-Essentials-Message",
+    "operation": "Processing",
+    "amount": 1000,
+    "key": "line12",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonCloudWatch",
+    "usageType": "APS1-DataProcessing-Bytes",
+    "operation": "PutLogEvents",
+    "amount": 0.25,
+    "key": "line13",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonCloudWatch",
+    "usageType": "APS1-TimedStorage-ByteHrs",
+    "operation": "",
+    "amount": 0.1,
+    "key": "line14",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AmazonCloudWatch",
+    "usageType": "APS1-CW:AlarmMonitorUsage",
+    "operation": "",
+    "amount": 4,
+    "key": "line15",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AWSAmplify",
+    "usageType": "APS1-BuildDuration",
+    "operation": "",
+    "amount": 60,
+    "key": "line16",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AWSAmplify",
+    "usageType": "APS1-DataStorage",
+    "operation": "",
+    "amount": 1.1,
+    "key": "line17",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AWSAmplify",
+    "usageType": "APS1-DataTransferOut",
+    "operation": "",
+    "amount": 21,
+    "key": "line18",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AWSAmplify",
+    "usageType": "APS1-HostingComputeRequestDuration",
+    "operation": "HostingComputeRequestDuration",
+    "amount": 11000,
+    "key": "line19",
+    "group": "AUREL"
+  },
+  {
+    "serviceCode": "AWSAmplify",
+    "usageType": "APS1-HostingComputeRequestCount",
+    "operation": "HostingComputeRequestCount",
+    "amount": 110000,
+    "key": "line20",
+    "group": "AUREL"
+  }
+]

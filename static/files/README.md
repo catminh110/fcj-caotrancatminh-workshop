@@ -1,13 +1,14 @@
 # Static Attachments Directory (`static/files/`)
 
-Thư mục này dùng để lưu trữ các file đính kèm (tài liệu, template IaC, script) phục vụ tải xuống trực tiếp trong workshop và proposal.
+Thư mục này lưu trữ toàn bộ tệp đính kèm phục vụ tải xuống trực tiếp trong Proposal, Worklog và 14 mô-đun Workshop.
 
-## Cấu trúc thư mục
+## Cấu trúc thư mục hiện tại
 
-- `2-Proposal/` — Tài liệu đính kèm của Proposal (ví dụ: file PDF ước tính chi phí AWS Pricing Calculator, tài liệu thiết kế...).
-- `5-Workshop/cloudformation/` — CloudFormation templates (`.yaml`, `.yml`, `.json`).
-- `5-Workshop/terraform/` — Terraform configurations (`.tf`, `.tfvars`, `.zip`).
-- `5-Workshop/docker/` — `Dockerfile`, `docker-compose.yml` và cấu hình container.
-- `5-Workshop/scripts/` — Shell scripts, Python/Node.js scripts hoặc file cấu hình hỗ trợ triển khai.
-
-> **[TODO - Chờ cập nhật tài nguyên]:** Khi bạn gửi file/tài nguyên vào, hãy đặt vào đúng thư mục tương ứng và liên kết tải xuống trong các bài viết tại `content/` sẽ được cập nhật chính xác.
+- `1-Worklog/` — Tệp CSV nhật ký công việc 12 tuần (`worklog-12-tuan-template.csv`).
+- `2-Proposal/` — Bảng dự toán chi phí (`aurel-cost-estimate.csv`) và sơ đồ kiến trúc XML (`AUREL-Architecture.xml`).
+- `5-Workshop/cloudformation/` — Template AWS SAM & CloudFormation (`template.yaml`, `artifacts.yaml`, `amplify.yaml`, `amplify-codecommit.yaml`, `observability.json`).
+- `5-Workshop/architecture/` — Sơ đồ kiến trúc & giám sát (`AUREL-Architecture.xml`, `AUREL-Architecture.drawio`, `AUREL-Monitoring.drawio`).
+- `5-Workshop/scripts/` — Python helper scripts (`bootstrap-admin.py`, `configure-api-logs.py`, `create-calculator-estimate.py`).
+- `5-Workshop/cost/` — Dữ liệu giả định, CSV bảng giá và kết quả API AWS Pricing Calculator.
+- `5-Workshop/evidence/` — Bộ tệp JSON ghi nhận kiểm thử backend, HTTP, menu, gallery, monitoring và video demo.
+- `5-Workshop/submission/` — Tệp tóm tắt dự án của nhóm (`AUREL-Project-Summary.md`).

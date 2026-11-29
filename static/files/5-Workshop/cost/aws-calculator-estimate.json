@@ -1,0 +1,11 @@
+{
+  "id": "5c91cb04-0f41-436d-ae5f-72733aa95e31",
+  "name": "AUREL-FCAJ-20261103",
+  "createdAt": "2026-11-03T22:25:08.618000+07:00",
+  "expiresAt": "2027-12-03T22:25:08.618000+07:00",
+  "rateType": "BEFORE_DISCOUNTS",
+  "rateTimestamp": "2026-11-03T22:25:08.650000+07:00",
+  "status": "VALID",
+  "totalCost": 5.996078600000001,
+  "costCurrency": "USD"
+}
