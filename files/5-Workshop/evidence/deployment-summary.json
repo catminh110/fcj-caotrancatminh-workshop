@@ -1,0 +1,15 @@
+{
+  "team": "FantasticFive",
+  "author": "Cao Trần Cát Minh",
+  "updated": "2026-11-03",
+  "applicationCommit": "ffe7deaa88b7090ad0f10ca60ed1f86f3cc16d8b",
+  "amplifyJob": "5",
+  "region": "ap-southeast-1",
+  "limits": [
+    "SES sandbox",
+    "Admin MFA OFF",
+    "No queue/outbox/WAF deployed",
+    "No direct Windows check",
+    "No production readiness claim"
+  ]
+}

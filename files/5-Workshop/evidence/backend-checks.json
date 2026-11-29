@@ -1,0 +1,62 @@
+{
+  "recordedDate": "2026-11-03",
+  "historical": true,
+  "checks": [
+    {
+      "name": "Cognito real login",
+      "pass": true
+    },
+    {
+      "name": "Gateway validates real access token and admin group",
+      "pass": true
+    },
+    {
+      "name": "Lambda rejects Cognito ID token for admin API",
+      "pass": true
+    },
+    {
+      "name": "Live reservation persisted to DynamoDB",
+      "pass": true
+    },
+    {
+      "name": "Repeat UUID is idempotent",
+      "pass": true
+    },
+    {
+      "name": "Admin reads one pending reservation",
+      "pass": true
+    },
+    {
+      "name": "Admin confirms reservation",
+      "pass": true
+    },
+    {
+      "name": "Confirmed status is persisted",
+      "pass": true
+    },
+    {
+      "name": "Cancellation transaction releases capacity",
+      "pass": true
+    },
+    {
+      "name": "S3 presigned URLs created",
+      "pass": true
+    },
+    {
+      "name": "Real S3 PUT",
+      "pass": true
+    },
+    {
+      "name": "Private S3 signed GET roundtrip",
+      "pass": true
+    },
+    {
+      "name": "Live contact form persists data",
+      "pass": true
+    },
+    {
+      "name": "Admin reads contact",
+      "pass": true
+    }
+  ]
+}

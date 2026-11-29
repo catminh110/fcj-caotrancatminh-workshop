@@ -1,0 +1,27 @@
+service,quantity,unit,rateUSD,monthlyUSD,source
+Amplify build,30,minute,0.01,0.30,https://aws.amazon.com/amplify/pricing/
+Amplify storage,1,GB-month,0.023,0.023,https://aws.amazon.com/amplify/pricing/
+Amplify transfer,20,GB,0.15,3.00,https://aws.amazon.com/amplify/pricing/
+Amplify SSR requests,100000,request,0.0000003,0.0300000,https://aws.amazon.com/amplify/pricing/
+Amplify SSR duration,2.777777777777777777777777778,GB-hour,0.20,0.5555555555555555555555555556,https://aws.amazon.com/amplify/pricing/
+Lambda arm64 compute,5000,GB-second,0.0000133334,0.0666670000,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSLambda/current/ap-southeast-1/index.json
+Lambda requests,100000,request,0.0000002,0.0200000,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSLambda/current/ap-southeast-1/index.json
+HTTP API requests,100000,request,0.00000125,0.12500000,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonApiGateway/current/ap-southeast-1/index.json
+DynamoDB strong reads,3200000,RRU,0.0000001425,0.4560000000,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDynamoDB/current/ap-southeast-1/index.json
+DynamoDB writes,20000,WRU,0.00000071,0.01420000,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDynamoDB/current/ap-southeast-1/index.json
+DynamoDB storage,0.1,GB-month,0.285,0.0285,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDynamoDB/current/ap-southeast-1/index.json
+DynamoDB PITR,0.1,GB-month,0.228,0.0228,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDynamoDB/current/ap-southeast-1/index.json
+S3 Standard storage,2,GB-month,0.025,0.050,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/ap-southeast-1/index.json
+S3 PUT,1000,request,0.000005,0.005000,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/ap-southeast-1/index.json
+S3 GET,10000,request,0.0000004,0.0040000,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/ap-southeast-1/index.json
+Cognito Essentials,5,MAU,0.015,0.075,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCognito/current/ap-southeast-1/index.json
+SES Essentials outbound,1000,email,0.00016,0.16000,https://aws.amazon.com/ses/pricing/
+CloudWatch logs ingestion,0.25,GB,0.70,0.1750,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/current/ap-southeast-1/index.json
+CloudWatch log storage,0.1,GB-month,0.03,0.003,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/current/ap-southeast-1/index.json
+CloudWatch standard alarms,4,alarm-month,0.10,0.40,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/current/ap-southeast-1/index.json
+CloudWatch dashboard budget,1,dashboard-month,3,3,https://aws.amazon.com/cloudwatch/pricing/
+Report Amplify transfer,1,GB,0.15,0.15,https://aws.amazon.com/amplify/pricing/
+Report Amplify storage,0.1,GB-month,0.023,0.0023,https://aws.amazon.com/amplify/pricing/
+API/S3 internet transfer allowance,1,budget allowance,2,2,"Planning allowance, not a quoted unit rate"
+CodeCommit allowance,1,budget allowance,1,1,Planning allowance; verify account/user/storage entitlements
+Report build and SSR allowance,1,budget allowance,0.5,0.5,Planning allowance; replace with observed build minutes and report SSR GB-hours

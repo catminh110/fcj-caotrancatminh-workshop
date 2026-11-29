@@ -1,0 +1,158 @@
+﻿BÁO CÁO WORKLOG THỰC TẬP TẠI AWS (12 TUẦN),,,,,,,
+"Template theo dõi tiến độ & công việc hằng ngày cho 12 tuần thực tập. Tự điền nội dung công việc, ngày và kết quả theo thực tế.",,,,,,,
+,,,,,,,
+Tuần,Mục tiêu tuần,Thứ,Công việc triển khai,"Ngày bắt đầu
+(DD/MM/YYYY)","Ngày hoàn thành
+(DD/MM/YYYY)",Nguồn tài liệu / Tham khảo,Kết quả đạt được
+Tuần 1,"1. Ghi nhớ rõ các quy định, hướng dẫn trong tài liệu AWS HCM
+2. Tìm được nhóm
+3. Tạo được tài khoản AWS và FCAJ",Thứ 2,"- Tạo tài khoản FCAJ, xem và ghi chú về nội quy, hướng dẫn của văn phòng
+- Tạo bảng nháp worklog để note công việc trong ngày",14/09/2026,14/09/2026,https://hcm-rules.awsfcaj.com/,"- Hiểu được AWS thật sự là gì, giải quyết vấn đề gì
+- Tạo thành công tài khoản AWS và FCAJ
+- Nắm rõ về quy định văn phòng, cách chia điểm thực tập và các hướng dẫn liên quan
+- Lên kế hoạch tạo môi trường làm việc và học tập, triển khai các hướng dẫn đầu tiên
+- Tìm được nhóm 4 bạn để cùng đồng hành trong 3 tháng thực tập tại AWS Study Group"
+,,Thứ 3,Tạo tài khoản AWS Free Tier,15/09/2026,18/09/2026,https://000001.awsstudygroup.com/,
+,,Thứ 4,Ra ngân hàng lấy sao kê tài khoản để xác thực thẻ Visa cho tài khoản AWS bị suspended,16/09/2026,16/09/2026,,
+,,Thứ 5,"- Kiểm tra mail liên tục để xem trạng thái tài khoản AWS đã được mở khóa chưa để bắt đầu làm các bài Lab
+- Xem video YouTube về các module đầu tiên của chương trình",17/09/2026,17/09/2026,https://www.youtube.com/@AWSStudyGroup,
+,,Thứ 6,"- Tìm nhóm, làm quen với các bạn trong AWS Study Group
+- Đăng nhập, tạo thư mục tài liệu AWS trên 3 máy tính cá nhân sau khi tạo tài khoản và liên kết thẻ thành công
+- Đăng ký lên văn phòng vào thứ 2 tuần sau",18/09/2026,19/09/2026,,
+Tuần 2,"1. Tham gia onboarding trực tiếp tại văn phòng AWS và hoàn thành 5 tasks nhận $200 AWS Credit
+2. Thiết lập thẻ thanh toán, AWS Budgets, bảo mật tài khoản (IAM User, MFA) và AWS CLI
+3. Tìm hiểu kiến thức nền tảng AWS Cloud và thống nhất định hướng sản phẩm cuối kỳ cùng nhóm",Thứ 2,"- Lên văn phòng AWS, check-in/check-out đúng giờ
+- Hoàn thành 5 tasks để nhận đủ $200 AWS Credit
+- Setup thẻ thanh toán mới, AWS Budgets và IAM User
+- Cài đặt AWS CLI thành công
+- Thảo luận thêm với nhóm về các task, hiểu rõ sản phẩm cuối kỳ (final production) của chương trình",21/09/2026,21/09/2026,https://000001.awsstudygroup.com/,"- Hoàn thành đủ 5 tasks onboarding tại văn phòng AWS và nhận đủ $200 AWS Credit
+- Thiết lập xong phương thức thanh toán, AWS Budgets, IAM User, MFA và AWS CLI
+- Hiểu rõ cấu trúc hạ tầng toàn cầu AWS, IAM Policies và CLI/CloudShell
+- Thống nhất với nhóm về định hướng sản phẩm cuối kỳ"
+,,Thứ 3,"- Học Module 1 về tổng quan điện toán đám mây AWS và hạ tầng toàn cầu (Regions, AZs, Edge Locations)
+- Ghi chú các khái niệm chính và mô hình trách nhiệm chung (Shared Responsibility Model)",22/09/2026,22/09/2026,https://www.youtube.com/@AWSStudyGroup,
+,,Thứ 4,"- Học sâu về AWS IAM (Users, Groups, Roles, Policies)
+- Thực hành bật bảo mật MFA cho tài khoản Root & IAM User theo nguyên tắc quyền tối thiểu",23/09/2026,23/09/2026,https://000002.awsstudygroup.com/,
+,,Thứ 5,"- Thực hành thao tác quản lý tài nguyên cơ bản qua AWS CLI
+- Cấu hình và làm quen với AWS CloudShell trên trình duyệt",24/09/2026,24/09/2026,https://000001.awsstudygroup.com/,
+,,Thứ 6,"- Họp nhóm cuối tuần tổng kết kiến thức Module 1
+- Rà soát trạng thái $200 credit và chi phí trên AWS Cost Explorer
+- Đăng ký lịch lên văn phòng tuần sau",25/09/2026,25/09/2026,,
+Tuần 3,"1. Tìm hiểu kiến thức mạng trên AWS (Amazon VPC, Subnets, Route Tables, IGW/NAT)
+2. Thực hành các bài Lab VPC và bảo mật mạng tầng biên
+3. Cùng nhóm thảo luận và chốt ý tưởng đề tài dự án cuối kỳ",Thứ 2,"- Xem video bài giảng Module 2 về kiến thức mạng cơ bản và CIDR
+- Tìm hiểu kiến trúc Amazon VPC, phân biệt Public/Private Subnets và Route Tables",28/09/2026,28/09/2026,https://www.youtube.com/@AWSStudyGroup,"- Hiểu rõ cách thiết kế mạng VPC chuẩn trên AWS với Public/Private Subnets, IGW, NAT Gateway và VPC Peering
+- Phân biệt rõ Security Groups và Network ACLs
+- Chốt đề tài dự án cuối kỳ AUREL · Dining & Wine theo kiến trúc Serverless trên AWS và dọn sạch tài nguyên Lab"
+,,Thứ 3,"- Tham dự AWS Cloud and AI Day Hanoi - Watch Party tại văn phòng AWS TP.HCM (Bitexco Tầng 26)
+- Thực hành Lab khởi tạo VPC tùy chỉnh trên AWS Console, gắn Internet Gateway và cấu hình NAT Gateway",29/09/2026,29/09/2026,https://000003.awsstudygroup.com/,
+,,Thứ 4,"- Tìm hiểu cơ chế bảo mật mạng tầng biên trên AWS
+- So sánh và thực hành cấu hình Security Groups (stateful) với Network ACLs (stateless)",30/09/2026,30/09/2026,,
+,,Thứ 5,"- Lên văn phòng AWS, check-in/check-out đúng giờ
+- Thực hành Lab kết nối VPC Peering
+- Họp nhóm thống nhất chọn đề tài dự án AUREL · Dining & Wine (website nhà hàng & đặt bàn Serverless trên AWS)",01/10/2026,01/10/2026,https://github.com/ndthuy21/aurel-restaurant,
+,,Thứ 6,"- Dọn dẹp toàn bộ tài nguyên Lab VPC (NAT Gateway, Elastic IP) để tránh phát sinh phí
+- Đăng ký lịch lên văn phòng tuần 4",02/10/2026,02/10/2026,,
+Tuần 4,"1. Tìm hiểu các dịch vụ tính toán trên AWS (EC2, ELB, Auto Scaling, Lambda, API Gateway)
+2. Đánh giá lý do lựa chọn mô hình Serverless cho dự án AUREL và liệt kê đầy đủ luồng nghiệp vụ",Thứ 2,"- Lên văn phòng AWS, check-in/check-out đúng giờ
+- Học Module 3 về Amazon EC2 (Instance Types, AMI, Key Pairs, Security Groups)
+- Trao đổi cùng nhóm về việc chọn kiến trúc Serverless thay vì EC2 truyền thống cho dự án AUREL",05/10/2026,05/10/2026,https://000004.awsstudygroup.com/,"- Thành thạo thao tác khởi tạo và tự động hóa cấu hình trên EC2 cũng như nguyên lý ALB và Auto Scaling
+- Xác định ưu thế tối ưu chi phí và vận hành của AWS Lambda + API Gateway HTTP API cho dự án AUREL
+- Hoàn thiện danh sách đặc tả luồng nghiệp vụ chính"
+,,Thứ 3,"- Thực hành khởi tạo EC2 Linux/Windows
+- Kết nối SSH vào instance và cấu hình chạy web server tự động qua User Data",06/10/2026,06/10/2026,,
+,,Thứ 4,"- Tìm hiểu cơ chế cân bằng tải với Application Load Balancer (ALB)
+- Học cách cấu hình Auto Scaling Group tự động co giãn tài nguyên",07/10/2026,07/10/2026,https://www.youtube.com/@AWSStudyGroup,
+,,Thứ 5,"- Nghiên cứu AWS Lambda (Node.js 22 runtime) và Amazon API Gateway (HTTP API)
+- Chuẩn bị nền tảng kiến trúc backend Serverless cho dự án AUREL",08/10/2026,08/10/2026,,
+,,Thứ 6,"Liệt kê chi tiết các luồng nghiệp vụ của AUREL: xem thực đơn 100 món, không gian nhà hàng, đặt bàn, liên hệ và trang quản trị Admin",09/10/2026,09/10/2026,,
+Tuần 5,"1. Học và thực hành các dịch vụ lưu trữ trên AWS (EBS, EFS, Amazon S3) và cơ chế S3 Presigned URL
+2. Khởi tạo khung mã nguồn frontend cho dự án AUREL, chuẩn bị dữ liệu mẫu và bản nháp Proposal",Thứ 2,Học Module 4 về các giải pháp lưu trữ đám mây: Amazon EBS, EFS và Amazon S3,12/10/2026,12/10/2026,https://www.youtube.com/@AWSStudyGroup,"- Hiểu rõ cách phân biệt EBS, EFS, S3 và bảo vệ bucket riêng tư bằng Block Public Access và Presigned URLs
+- Khởi tạo thành công dự án aurel-restaurant (Next.js 15 + TypeScript + Tailwind CSS) phong cách dark/gold
+- Hoàn thiện bộ dữ liệu mẫu 100 món Việt kèm ảnh WebP và bản nháp Proposal"
+,,Thứ 3,"- Thực hành Lab tạo S3 Bucket, bật Block Public Access
+- Cấu hình Versioning và Lifecycle Rules tự động quản lý vòng đời tệp",13/10/2026,13/10/2026,,
+,,Thứ 4,"- Lên văn phòng AWS, check-in/check-out đúng giờ
+- Tìm hiểu cơ chế S3 Presigned URL (PUT 2 phút / GET 15 phút) cho upload và hiển thị ảnh món ăn riêng tư trong AUREL",14/10/2026,14/10/2026,https://github.com/ndthuy21/aurel-restaurant,
+,,Thứ 5,"- Khởi tạo khung dự án aurel-restaurant với Next.js 15, React 19, TypeScript và Tailwind CSS
+- Thiết kế giao diện chủ đạo theo tông màu dark/gold",15/10/2026,15/10/2026,,
+,,Thứ 6,"- Xây dựng bộ dữ liệu mẫu 100 món ăn Việt kèm ảnh WebP và ghi chú nguồn/giấy phép ảnh
+- Viết bản nháp Proposal cho dự án nhóm",16/10/2026,16/10/2026,,
+Tuần 6,"1. Học các dịch vụ cơ sở dữ liệu trên AWS (RDS, Aurora, Amazon DynamoDB)
+2. Thiết kế kiến trúc Single-Table trên DynamoDB và lớp lưu trữ cục bộ FileStore cho dự án AUREL",Thứ 2,Học Module 5 về cơ sở dữ liệu quan hệ (RDS, Aurora) và cơ sở dữ liệu NoSQL (Amazon DynamoDB),19/10/2026,19/10/2026,https://www.youtube.com/@AWSStudyGroup,"- Hiểu rõ nguyên lý thiết kế Single-Table trên DynamoDB, Query, TTL và Transaction chống ghi đè cạnh tranh
+- Hoàn thành lớp FileStore cục bộ chạy dữ liệu mẫu độc lập trên máy cá nhân
+- Chốt cấu trúc bảng DynamoDB Single-Table cho 5 nhóm dữ liệu (menu, reservations, contacts, slots, limits)"
+,,Thứ 3,"- Tìm hiểu cách thiết kế khóa chính pk + sk trên DynamoDB
+- Nắm cơ chế truy vấn Query/Scan và tính năng TTL tự động xóa bản ghi hết hạn",20/10/2026,20/10/2026,,
+,,Thứ 4,Nghiên cứu DynamoDB Transactions (giao dịch nguyên tử & ghi có điều kiện) xử lý chống đặt trùng chỗ cùng khung giờ,21/10/2026,21/10/2026,,
+,,Thứ 5,Viết lớp FileStore chạy dữ liệu JSON cục bộ (.data/aurel.json) để nhóm phát triển và test giao diện độc lập,22/10/2026,22/10/2026,,
+,,Thứ 6,"- Lên văn phòng AWS, check-in/check-out đúng giờ
+- Cùng nhóm mình chốt thiết kế bảng DynamoDB Single-Table (menu, reservations, contacts, slots 24 khách/khung giờ, limits TTL)
+- Thứ 7 (24/10/2026): Tham dự First Cloud AI Journey: Weekly Meet Up 24/10 tại văn phòng AWS (tương tác Q&A nhận nón AWS)",23/10/2026,24/10/2026,https://github.com/ndthuy21/aurel-restaurant,
+Tuần 7,"1. Xây dựng các trang giao diện khách hàng của website AUREL · Dining & Wine
+2. Tìm hiểu xác thực người dùng với Amazon Cognito, JWT Authorizer và AWS SAM",Thứ 2,"Phát triển trang chủ (/), trang giới thiệu (/about) và trang không gian nhà hàng (/gallery) tích hợp dialog lightbox phóng to ảnh",26/10/2026,26/10/2026,https://github.com/ndthuy21/aurel-restaurant,"- Hoàn thiện toàn bộ luồng giao diện phía khách hàng (/, /about, /gallery, /menu, /reservation, /contact) kèm validation với Zod
+- Nắm rõ quy trình xác thực giữa Next.js BFF, Amazon Cognito User Pool và API Gateway JWT Authorizer
+- Xây dựng khung sườn file infra/template.yaml bằng AWS SAM"
+,,Thứ 3,"- Xây dựng trang thực đơn (/menu) đọc 100 món từ API
+- Hỗ trợ tìm kiếm tên món có dấu/không dấu, lọc theo nhóm món, lọc món chay và phân trang 12 món/trang",27/10/2026,27/10/2026,,
+,,Thứ 4,"- Xây dựng form đặt bàn (/reservation) và form liên hệ (/contact)
+- Kiểm tra dữ liệu đầu vào bằng thư viện Zod",28/10/2026,28/10/2026,,
+,,Thứ 5,"- Tìm hiểu Amazon Cognito User Pool và luồng đăng nhập USER_PASSWORD_AUTH
+- Nghiên cứu cơ chế xác thực JWT Authorizer trên Amazon API Gateway",29/10/2026,29/10/2026,https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-jwt-authorizer.html,
+,,Thứ 6,"- Tìm hiểu AWS SAM (Serverless Application Model)
+- Bắt đầu viết file định nghĩa hạ tầng infra/template.yaml cho các tài nguyên backend",30/10/2026,30/10/2026,,
+Tuần 8,"1. Phát triển backend AWS Lambda và lớp lưu trữ Amazon DynamoDB (DynamoStore)
+2. Tích hợp xác thực quản trị Amazon Cognito, gửi email Amazon SES và giám sát log CloudWatch",Thứ 2,"- Viết lớp DynamoStore kết nối Amazon DynamoDB thực tế
+- Xử lý đặt bàn có điều kiện chống vượt 24 khách/khung giờ và chống trùng lặp bằng UUID idempotency",02/11/2026,02/11/2026,,"- Hoàn thành lớp DynamoStore và Lambda handler đáp ứng đầy đủ public API và admin API kiểm soát nhóm admin
+- Tích hợp thành công xác thực Cognito qua BFF cookie HttpOnly và gửi email xác nhận tiếp nhận đặt bàn qua SES
+- Bổ sung cơ chế chống spam Rate Limiting TTL và theo dõi log trên CloudWatch"
+,,Thứ 3,Xây dựng Lambda handler (src/aws/handler.ts) xử lý các public route (GET /menu, POST /reservations, POST /contact) và route quản trị /admin/*,03/11/2026,03/11/2026,,
+,,Thứ 4,"- Lên văn phòng AWS, check-in/check-out đúng giờ
+- Họp nhóm tích hợp đăng nhập Amazon Cognito qua tầng BFF Next.js (/api/admin/*), lưu token vào cookie HttpOnly và kiểm tra nhóm admin",04/11/2026,04/11/2026,https://github.com/ndthuy21/aurel-restaurant,
+,,Thứ 5,"- Tích hợp Amazon SES vào Lambda để tự động gửi email thông báo tiếp nhận yêu cầu đặt bàn cho khách
+- Xử lý ghi log lỗi an toàn mà không làm mất bản ghi đặt bàn đã lưu",05/11/2026,05/11/2026,,
+,,Thứ 6,"- Cấu hình giới hạn tần suất gọi API (Rate Limiting: 30 yêu cầu/IP/15 phút và 5 yêu cầu/email/15 phút)
+- Theo dõi log và chỉ số hoạt động trên Amazon CloudWatch",06/11/2026,06/11/2026,,
+Tuần 9,"1. Đóng gói ứng dụng cho môi trường production và viết các script triển khai tự động
+2. Triển khai backend bằng AWS SAM (ap-southeast-1) và đưa frontend lên AWS Amplify Hosting",Thứ 2,Viết các script vận hành: đóng gói bundle Lambda (scripts/build-lambda.mjs), nạp 100 món lên DynamoDB (scripts/seed-aws.mjs) và tạo admin Cognito (scripts/create-admin.mjs),09/11/2026,09/11/2026,,"- Triển khai thành công toàn bộ backend Serverless (aurel-backend) lên region ap-southeast-1 bằng AWS SAM và nạp dữ liệu 100 món lên DynamoDB
+- Đưa frontend Next.js lên AWS Amplify Hosting thành công kèm biến môi trường SSR và CORS đồng bộ
+- Hoàn thành buổi review tiến độ tại văn phòng AWS và dự FCAJ x FPTU Cloud Mastery #1 (14/11/2026)"
+,,Thứ 3,"- Lên văn phòng AWS, check-in/check-out đúng giờ
+- Cùng nhóm chạy sam validate, sam build và sam deploy --guided triển khai stack aurel-backend lên ap-southeast-1",10/11/2026,10/11/2026,https://docs.aws.amazon.com/serverless-application-model/,
+,,Thứ 4,"- Đóng gói bản phát hành của dự án (Package AUREL restaurant for production deployment)
+- Hoàn thiện cấu hình build amplify.yml và template infra/amplify.yaml",11/11/2026,11/11/2026,,
+,,Thứ 5,"- Kết nối repository với AWS Amplify Hosting, cấu hình biến môi trường SSR (scripts/amplify-env.mjs)
+- Cập nhật lại FrontendOrigin cho CORS của API Gateway và S3",12/11/2026,12/11/2026,https://main.d2rkhtb7c0k5r7.amplifyapp.com/,
+,,Thứ 6,"- Kiểm tra hoạt động thực tế của hệ thống trên domain Amplify
+- Thứ 7 (14/11/2026): Lên văn phòng AWS check-in, tham dự FCAJ x FPTU Cloud Mastery #1 (AI From Scratch) và review tiến độ cùng nhóm",13/11/2026,14/11/2026,,
+Tuần 10,"1. Hoàn thiện tính năng upload ảnh món ăn lên Amazon S3 riêng tư qua Presigned URL và chỉnh sửa thực đơn trực quan
+2. Xây dựng tài liệu kỹ thuật dự án, kiểm thử tự động với Vitest và khởi tạo website báo cáo thực tập Hugo",Thứ 2,"- Phát triển tính năng upload ảnh món ăn trực tiếp lên S3 riêng tư qua Presigned URL
+- Hoàn thiện giao diện thêm/sửa món trực quan trong trang Admin (Add photo uploads and visual menu editing)",16/11/2026,16/11/2026,https://github.com/ndthuy21/aurel-restaurant,"- Hoàn thành tính năng quản lý ảnh món ăn trên Amazon S3 riêng tư bằng Presigned URLs
+- Hoàn thiện tài liệu kỹ thuật docs/guide.md, phương án CodeCommit và khởi tạo khung website báo cáo Hugo
+- Vượt qua toàn bộ unit/integration tests và HTTP smoke tests (pnpm check, pnpm test:smoke)"
+,,Thứ 3,"- Lên văn phòng AWS, check-in đúng giờ
+- Hoàn thiện tài liệu kỹ thuật docs/guide.md và sơ đồ kiến trúc AWS trên README.md
+- Thiết lập website báo cáo thực tập Hugo (fcj-caotrancatminh-workshop)",17/11/2026,17/11/2026,https://github.com/catminh110/fcj-caotrancatminh-workshop,
+,,Thứ 4,Xây dựng phương án triển khai dự phòng qua AWS CodeCommit (infra/artifacts.yaml, infra/amplify-codecommit.yaml) không phụ thuộc GitHub token,18/11/2026,18/11/2026,,
+,,Thứ 5,Viết và chạy bộ unit/integration test bằng Vitest (tests/) cho xác thực, sức chứa đặt bàn và DynamoDB mock,19/11/2026,19/11/2026,,
+,,Thứ 6,"- Chạy kiểm thử tự động pnpm check và pnpm test:smoke để xác minh toàn bộ luồng ổn định trên bản production cục bộ
+- Thứ 7 (21/11/2026): Tham dự AWS Student Community Day Vietnam 2026 tại văn phòng AWS (tầng 26 Bitexco), tham gia Quiz Quest / Word Quest và nhận quà trên sân khấu",20/11/2026,21/11/2026,,
+Tuần 11,"1. Kiểm thử các luồng nghiệp vụ trên môi trường AWS thực tế, kiểm tra bảo mật phân quyền và giám sát log
+2. Biên soạn đầy đủ nội dung Proposal, bài AWS Workshop, bài Blog và ghi chú sự kiện lên trang báo cáo",Thứ 2,"Kiểm thử toàn bộ bản demo trên AWS Amplify: duyệt 100 món ăn, tìm kiếm không dấu, lọc món chay, đặt bàn và liên hệ",23/11/2026,23/11/2026,https://main.d2rkhtb7c0k5r7.amplifyapp.com/,"- Xác nhận toàn bộ tính năng trên bản production Amplify hoạt động ổn định, kiểm soát đúng quyền Admin và S3
+- Kiểm tra thành công log thực tế trên CloudWatch và Amplify SSR logs
+- Hoàn thiện nội dung Bản đề xuất (Proposal) và các module bài AWS Workshop"
+,,Thứ 3,"- Kiểm thử bảo mật trang Admin: xác minh tài khoản không thuộc nhóm admin hoặc token hết hạn bị API Gateway/Lambda từ chối (401/403)
+- Đảm bảo public không đọc được danh sách đặt bàn/lời nhắn",24/11/2026,24/11/2026,,
+,,Thứ 4,Kiểm tra log vận hành của AWS Lambda trên Amazon CloudWatch và build/SSR log trên AWS Amplify Console,25/11/2026,25/11/2026,,
+,,Thứ 5,"Biên soạn nội dung chi tiết Bản đề xuất (Proposal) và các phần Tổng quan, Kiến trúc, Triển khai SAM/Amplify, Bảo mật, Kiểm thử, CloudWatch và Chi phí cho bài AWS Workshop",26/11/2026,26/11/2026,,
+,,Thứ 6,Tổng hợp các bài blog kỹ thuật đã viết và ghi chú các sự kiện công nghệ đã tham gia lên trang portfolio,27/11/2026,27/11/2026,,
+Tuần 12,"1. Hoàn thiện quy trình dọn dẹp tài nguyên AWS (Clean Up) an toàn, tránh phát sinh chi phí sau thực tập
+2. Hoàn tất toàn bộ nội dung báo cáo song ngữ Việt và Anh và chuẩn bị bảo vệ / thuyết trình tổng kết OJT",Thứ 2,"Viết hướng dẫn dọn dẹp tài nguyên (Clean Up) chi tiết: xóa Amplify App, chạy sam delete --stack-name aurel-backend và xóa thủ công DynamoDB / S3 có chính sách Retain",30/11/2026,30/11/2026,,"- Hoàn thiện quy trình dọn dẹp tài nguyên AWS đầy đủ, đảm bảo chi phí bằng không sau demo
+- Đồng bộ nội dung website báo cáo thực tập song ngữ (Việt và Anh) và deploy lên GitHub Pages
+- Sẵn sàng cùng nhóm mình báo cáo tổng kết đồ án AUREL · Dining & Wine và hoàn thành kỳ thực tập OJT"
+,,Thứ 3,"- Rà soát và đồng bộ toàn bộ nội dung song ngữ (Tiếng Việt & Tiếng Anh) trên website báo cáo Hugo
+- Kiểm tra lại liên kết, bảng biểu và hình ảnh hiển thị",01/12/2026,01/12/2026,,
+,,Thứ 4,Hoàn thiện phần Tự đánh giá (Self-Assessment) và Chia sẻ, đóng góp ý kiến (Feedback) cho chương trình FCAJ,02/12/2026,02/12/2026,,
+,,Thứ 5,Họp nhóm tổng duyệt slide thuyết trình, kịch bản demo trực tiếp dự án AUREL · Dining & Wine và phân công trình bày,03/12/2026,03/12/2026,,
+,,Thứ 6,"- Kiểm tra lần cuối toàn bộ hai kho mã nguồn GitHub (aurel-restaurant & fcj-caotrancatminh-workshop)
+- Xuất bản GitHub Pages, nộp báo cáo thực tập và hoàn thành kỳ OJT",04/12/2026,04/12/2026,https://github.com/catminh110/fcj-caotrancatminh-workshop,

@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-11-24T15:10:20.889782+00:00",
+  "url": "https://youtu.be/_Dpp0RJAG_w",
+  "videoId": "_Dpp0RJAG_w",
+  "title": "Dự án AWS Nhóm FantasticFive",
+  "channel": "Huỳnh Trí Nhân",
+  "durationSeconds": 261,
+  "playability": "OK",
+  "embeddingAllowed": true,
+  "private": false,
+  "browserPlayback": "Started in an anonymous browser session.",
+  "review": "Visual spot checks across the video show AUREL guest pages, reservation/contact forms and the admin menu.",
+  "reviewedPositionsSeconds": [
+    10,
+    65,
+    125,
+    185,
+    215,
+    225,
+    245,
+    255
+  ],
+  "reviewScope": "Anonymous playback and visual spot checks of the live AUREL demo, including guest pages, forms, reservation admin, menu admin and messages. Audio was not transcribed."
+}

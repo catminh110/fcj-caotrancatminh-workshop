@@ -1,0 +1,230 @@
+{
+  "type": "Independent planning estimate; not an AWS Pricing Calculator export or invoice",
+  "date": "2026-11-03",
+  "region": "ap-southeast-1",
+  "scenario": {
+    "visits": 10000,
+    "apiRequests": 100000,
+    "ssrRequests": 100000,
+    "ssrSeconds": 0.2,
+    "ssrGB": 0.5,
+    "lambdaSeconds": 0.2,
+    "lambdaGB": 0.25,
+    "deliveredGB": 20,
+    "email": 1000,
+    "adminMAU": 5
+  },
+  "costLines": [
+    {
+      "service": "Amplify build",
+      "quantity": "30",
+      "unit": "minute",
+      "rateUSD": "0.01",
+      "monthlyUSD": "0.30",
+      "source": "https://aws.amazon.com/amplify/pricing/"
+    },
+    {
+      "service": "Amplify storage",
+      "quantity": "1",
+      "unit": "GB-month",
+      "rateUSD": "0.023",
+      "monthlyUSD": "0.023",
+      "source": "https://aws.amazon.com/amplify/pricing/"
+    },
+    {
+      "service": "Amplify transfer",
+      "quantity": "20",
+      "unit": "GB",
+      "rateUSD": "0.15",
+      "monthlyUSD": "3.00",
+      "source": "https://aws.amazon.com/amplify/pricing/"
+    },
+    {
+      "service": "Amplify SSR requests",
+      "quantity": "100000",
+      "unit": "request",
+      "rateUSD": "0.0000003",
+      "monthlyUSD": "0.0300000",
+      "source": "https://aws.amazon.com/amplify/pricing/"
+    },
+    {
+      "service": "Amplify SSR duration",
+      "quantity": "2.777777777777777777777777778",
+      "unit": "GB-hour",
+      "rateUSD": "0.20",
+      "monthlyUSD": "0.5555555555555555555555555556",
+      "source": "https://aws.amazon.com/amplify/pricing/"
+    },
+    {
+      "service": "Lambda arm64 compute",
+      "quantity": "5000",
+      "unit": "GB-second",
+      "rateUSD": "0.0000133334",
+      "monthlyUSD": "0.0666670000",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSLambda/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "Lambda requests",
+      "quantity": "100000",
+      "unit": "request",
+      "rateUSD": "0.0000002",
+      "monthlyUSD": "0.0200000",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSLambda/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "HTTP API requests",
+      "quantity": "100000",
+      "unit": "request",
+      "rateUSD": "0.00000125",
+      "monthlyUSD": "0.12500000",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonApiGateway/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "DynamoDB strong reads",
+      "quantity": "3200000",
+      "unit": "RRU",
+      "rateUSD": "0.0000001425",
+      "monthlyUSD": "0.4560000000",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDynamoDB/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "DynamoDB writes",
+      "quantity": "20000",
+      "unit": "WRU",
+      "rateUSD": "0.00000071",
+      "monthlyUSD": "0.01420000",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDynamoDB/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "DynamoDB storage",
+      "quantity": "0.1",
+      "unit": "GB-month",
+      "rateUSD": "0.285",
+      "monthlyUSD": "0.0285",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDynamoDB/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "DynamoDB PITR",
+      "quantity": "0.1",
+      "unit": "GB-month",
+      "rateUSD": "0.228",
+      "monthlyUSD": "0.0228",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDynamoDB/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "S3 Standard storage",
+      "quantity": "2",
+      "unit": "GB-month",
+      "rateUSD": "0.025",
+      "monthlyUSD": "0.050",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "S3 PUT",
+      "quantity": "1000",
+      "unit": "request",
+      "rateUSD": "0.000005",
+      "monthlyUSD": "0.005000",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "S3 GET",
+      "quantity": "10000",
+      "unit": "request",
+      "rateUSD": "0.0000004",
+      "monthlyUSD": "0.0040000",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "Cognito Essentials",
+      "quantity": "5",
+      "unit": "MAU",
+      "rateUSD": "0.015",
+      "monthlyUSD": "0.075",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCognito/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "SES Essentials outbound",
+      "quantity": "1000",
+      "unit": "email",
+      "rateUSD": "0.00016",
+      "monthlyUSD": "0.16000",
+      "source": "https://aws.amazon.com/ses/pricing/"
+    },
+    {
+      "service": "CloudWatch logs ingestion",
+      "quantity": "0.25",
+      "unit": "GB",
+      "rateUSD": "0.70",
+      "monthlyUSD": "0.1750",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "CloudWatch log storage",
+      "quantity": "0.1",
+      "unit": "GB-month",
+      "rateUSD": "0.03",
+      "monthlyUSD": "0.003",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "CloudWatch standard alarms",
+      "quantity": "4",
+      "unit": "alarm-month",
+      "rateUSD": "0.10",
+      "monthlyUSD": "0.40",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/current/ap-southeast-1/index.json"
+    },
+    {
+      "service": "CloudWatch dashboard budget",
+      "quantity": "1",
+      "unit": "dashboard-month",
+      "rateUSD": "3",
+      "monthlyUSD": "3",
+      "source": "https://aws.amazon.com/cloudwatch/pricing/"
+    },
+    {
+      "service": "Report Amplify transfer",
+      "quantity": "1",
+      "unit": "GB",
+      "rateUSD": "0.15",
+      "monthlyUSD": "0.15",
+      "source": "https://aws.amazon.com/amplify/pricing/"
+    },
+    {
+      "service": "Report Amplify storage",
+      "quantity": "0.1",
+      "unit": "GB-month",
+      "rateUSD": "0.023",
+      "monthlyUSD": "0.0023",
+      "source": "https://aws.amazon.com/amplify/pricing/"
+    },
+    {
+      "service": "API/S3 internet transfer allowance",
+      "quantity": "1",
+      "unit": "budget allowance",
+      "rateUSD": "2",
+      "monthlyUSD": "2",
+      "source": "Planning allowance, not a quoted unit rate"
+    },
+    {
+      "service": "CodeCommit allowance",
+      "quantity": "1",
+      "unit": "budget allowance",
+      "rateUSD": "1",
+      "monthlyUSD": "1",
+      "source": "Planning allowance; verify account/user/storage entitlements"
+    },
+    {
+      "service": "Report build and SSR allowance",
+      "quantity": "1",
+      "unit": "budget allowance",
+      "rateUSD": "0.5",
+      "monthlyUSD": "0.5",
+      "source": "Planning allowance; replace with observed build minutes and report SSR GB-hours"
+    }
+  ],
+  "totalUSD": "12.16602255555555555555555556",
+  "budgetWith25Percent": "15.20752819444444444444444445",
+  "calculatorShareUrl": null
+}
